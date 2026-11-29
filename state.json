@@ -1,7 +1,7 @@
 {
   "version": 1,
   "status": "ok",
-  "last_attempt_at": "2026-11-28T20:13:13.239702+00:00",
+  "last_attempt_at": "2026-11-29T01:21:39.936092+00:00",
   "retention_days": 365,
   "query_days": 7,
   "feeds": {
@@ -9,9 +9,9 @@
       "name": "蔣萬安",
       "url": "https://news.google.com/rss/search?q=%22%E8%94%A3%E8%90%AC%E5%AE%89%22+when%3A7d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
       "status": "ok",
-      "last_attempt_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_success_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_nonempty_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_attempt_at": "2026-11-29T01:21:39.936092+00:00",
+      "last_success_at": "2026-11-29T01:21:39.936092+00:00",
+      "last_nonempty_at": "2026-11-29T01:21:39.936092+00:00",
       "raw_count": 100,
       "accepted_count": 100,
       "skipped_count": 0,
@@ -23,12 +23,12 @@
       "name": "沈伯洋",
       "url": "https://news.google.com/rss/search?q=%22%E6%B2%88%E4%BC%AF%E6%B4%8B%22+when%3A7d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
       "status": "ok",
-      "last_attempt_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_success_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_nonempty_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_attempt_at": "2026-11-29T01:21:39.936092+00:00",
+      "last_success_at": "2026-11-29T01:21:39.936092+00:00",
+      "last_nonempty_at": "2026-11-29T01:21:39.936092+00:00",
       "raw_count": 100,
-      "accepted_count": 100,
-      "skipped_count": 0,
+      "accepted_count": 99,
+      "skipped_count": 1,
       "etag": null,
       "last_modified": null,
       "error": null
@@ -36,32 +36,158 @@
   },
   "articles": [
     {
-      "id": "0546b1ff53a74a1e383f3c0b",
-      "title": "台北市長選舉／成功守住首都 蔣萬安承諾檢討施政、採納建言",
-      "source": "Rti 中央廣播電臺",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oUEk5T1BMakhlZWNDYnJVbkhBNnJzZUU1MVRLbi1GRXQxMGZzUGdwTlhGQlVJQzhvX0JxOVh2Sk5hcUtXelpSRlZ4Um9aeV9uOTVZT1BsSXY?oc=5",
+      "id": "30a371e1dec47f33c728a431",
+      "title": "圖解》蔣萬安拿下台北10區！文山區得票率「破6成最高」 沈伯洋僅2區勝出 | 蔣季容 | 新聞",
+      "source": "Storm.mg",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42VFJPYnVUMTdjckk2MnQ5ak9rajY3LUdfRjdaOHZPY3lzbFh5WUh4N0RiRTJZRVlpVlctWXhsSzJwRUhGRGRlaERhWTdPUQ?oc=5",
       "people": [
-        "jiang"
+        "jiang",
+        "shen"
       ],
-      "published_at": "2026-11-28T18:57:06+00:00",
-      "fingerprint": "61647d6504999d94cdac7aecae06e2416cf917a07eed9a93e376991ff132d006",
-      "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "published_at": "2026-11-29T00:50:00+00:00",
+      "fingerprint": "b2a9b2a5ea4f9a2582cddc518acc92df2b75001686dd5c3afa29790c18b87d1d",
+      "first_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
-      "id": "df892eb28e8e6b6c74138a96",
-      "title": "台北市長選舉／總統：沈伯洋打出漂亮一仗 盼支持者團結勿喪氣",
-      "source": "Rti 中央廣播電臺",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRWHo3Q0NVUGp5a3BEaEVubE9DYS00VkpFNDM5STJSWFZ6TEo4NklkbnE1Y3NxZjltZmdTMzlCY1QyWl8tQUp2cTJuNThJVnJEb2N6WWlERmc?oc=5",
+      "id": "87745136ff80b95bdd4822ea",
+      "title": "野島剛：沈伯洋受歡迎的祕密 台灣人的「我的推」",
+      "source": "天下雜誌",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTQkdtQ3ktM01wRWhGTFZ2UVBYM2x3RFdnV053UnBDa0pxWk83WWMxYThfSnFZRXlvMVpnUll1SXZrd1YybzU5OFRTMlNvUQ?oc=5",
       "people": [
         "shen"
       ],
-      "published_at": "2026-11-28T18:56:52+00:00",
-      "fingerprint": "359636976f708d96b9e9b9848a071edfaad11f3927ba2d43246a7f83c8e69179",
+      "published_at": "2026-11-29T00:48:31+00:00",
+      "fingerprint": "32d9a45966a54e45f09dbcc28b511ad0fce34d3020584d2a4c9794d26083700d",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "history": []
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "history": [
+        {
+          "title": "野島剛：沈伯洋受歡迎的祕密 台灣人的「我的推」",
+          "fingerprint": "c363b76b20a4a779ab70dba29280750f8e73fc76d5a04bf03c2a73e1916af514",
+          "replaced_at": "2026-11-29T01:21:39.936092+00:00"
+        }
+      ]
+    },
+    {
+      "id": "03d7df1449c2061914d2a3b7",
+      "title": "【快訊／沈伯洋承認敗選「我輸了」 呼籲支持者一起祝福蔣萬安】 （#大表哥）",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxPYUwwbnYyRnJ1V041LVRyQ290X3RPRXBveXVYbXN4eHdHYzhmbU1FVHRFcGRhNXNXdW5JQUVaZTg0ZDlId0JVVEo0U05ob3dleXg2bGxWbEFnUkJqbXFOVmlrMDA0NVl2UVo2cl9UMXdySjIyUEZ6dmRZMEs5MENValRRb3lwbFhBa0x1UDJhQjBVSWFOdUo4ZEl0SGNnUms4VEdJWEZHWnlHZno0ZkdNMEltTW9HOG01eUxzdG9ibWFXdDdMMUlTcDhPUnBtZ2FKY1U4elZhUUhsTWtyVzRvUG44ODZiM0lJb0w5U1I1eDVWZzkzUWtZdmlYa1lEeWZST2s1OHhvc1N0TjlSS0oxSjNtQnRldmtsbHJUUlktdXpwTVJGUVhQQUxRZWg5RnFJcFVLQXNaQmVtWWhVN2tYR1hGZFRKZXh2TWRsb3gxVVNyRV9kOXNnZl9JamFnR3VqVmxWNzBFR2V2U2xQYUdvY1EwcmU0OGpMZGxGS3Z0ZjdIdXVuZU5kaVlyM3N2STVMell0OUdicHZnU2hudXVCaDhXRVBlbDFMQU93Y2xoZw?oc=5",
+      "people": [
+        "jiang",
+        "shen"
+      ],
+      "published_at": "2026-11-28T23:52:02+00:00",
+      "fingerprint": "221ec2d6341c9262aae749de947c20bd8757f1f13096b0abcb540664f64f475c",
+      "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "history": [
+        {
+          "title": "【快訊／沈伯洋承認敗選「我輸了」 呼籲支持者一起祝福蔣萬安】 （#大表哥）",
+          "fingerprint": "bfce6e6e3fd0a03a36c5e64f5d145b7d2330d0df4f23e72ca9800521c800d90a",
+          "replaced_at": "2026-11-28T20:13:13.239702+00:00"
+        },
+        {
+          "title": "【快訊／沈伯洋承認敗選「我輸了」 呼籲支持者一起祝福蔣萬安】 （#大表哥）",
+          "fingerprint": "301b6e400da769b186bf8d5301e6a5bf04b3f1622b17d0a8b4ea64d9c27ebb7d",
+          "replaced_at": "2026-11-29T01:21:39.936092+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dc6c1762eb5ae31a6cb1e80b",
+      "title": "【快訊／沈伯洋認了敗選致電蔣萬安 「有很多的市政建議可分享」】 （#大表哥）",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQMzVkOVNCUW0xUVFJS19jUTFKWk5qQUJlTzZFajN5YmV3bzhSeTNpT0JCYUQyc1JxaTBTVzZWNFB1eFhrWFVHeWNyWEIwdzdoUWNXeGozVjlTZHprd1lNRlNvYVk5Q1Z3MFZ0bDdDeGNuWDJZVlRUUC1lUnhxZGluLXM5S1d6V2hubE91cFF0OWhydnRXZjZCWnNsZmRMOFZVLUhNWkpWRUtVNjJ5cGZhVjJXRW1HbldzVWo0NjMtV2RseUFoSEJFS3FVRldXcnNGQnlxQzc5YTdLeVgzbHhqSFk0QzFxTllmVzcwODhSZmU5bHBHMHZ1eW80Vk1oZXozN281WmJTcjBlMV94d0VVWnI5Z2ZLQXRCNnBRY0d4UklzTHBZOE8wX2hUV1g4QUxKcTBjMThGSWN3Nnl2UVJsQUJtLUtwa3lWY0JVV2hidldySTBGSU0yZHJ3YjBXa2h3aE12ME95eDlULTBhU0xlWGxFQ3ktdnpOQktxbTk1QXR6eW9NXzlXTTRBX0ZCZjkxQ00xSXR0X0x4bW8zSi1xNGplc0U5bzdQSWlrRlZBeTVjNDhYeGhMb09SSQ?oc=5",
+      "people": [
+        "jiang",
+        "shen"
+      ],
+      "published_at": "2026-11-28T23:37:45+00:00",
+      "fingerprint": "a661a9d4a9f96bd3c60c86249027f5f077ccdb15e598fa53e2cfc36704f86020",
+      "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "history": [
+        {
+          "title": "【快訊／沈伯洋認了敗選致電蔣萬安 「有很多的市政建議可分享」】 （#大表哥）",
+          "fingerprint": "3ca739e769f7ba1644eaf64a7dabe3217c3a256be5165ad8116c13496ee0f8fd",
+          "replaced_at": "2026-11-28T20:13:13.239702+00:00"
+        },
+        {
+          "title": "【快訊／沈伯洋認了敗選致電蔣萬安 「有很多的市政建議可分享」】 （#大表哥）",
+          "fingerprint": "f3d4b7f2a2abe051dc74c0933c4fb341e8f88cb083729facc900d0c62d72817a",
+          "replaced_at": "2026-11-29T01:21:39.936092+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c0619f0ab4185e6e3768e4a1",
+      "title": "【「台北人不值得沈伯洋！」蔣萬安一路領先 支持者嘆：頭腦怎麼了】 （#大表哥）",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOU1lWWkU1Y1AyTDBqRWk1dGRMaThPbmNTc1hIX0FYazJlVkozMHM0UEZBNUhLZHVBb3dzZTBsWDdHZENlMUNlZllpNW1OSzNleThvUktDREdiUGFwNk1zUngtZjhtc0lzcUNjRmxpUXFLUlJCanIyUWo1cHFzWHZDVmljMURBeGlpRGdIUzlpdWw4U2FzaUNHQXBSY0ZmY2Zxa281ZFJ5bW1wNGowOThvSG9HcFhYMmIwZ25WUGRSRWZIWTg3ZzliNzFUVUZ6Yk1jWVFuemY3MlFDdmNiejdmd094MDduTkYxUW9sVk9sTzVMSnRweC1lTm03TzNQV2tUb2xjdzZad0NzMGxVSngtSjhHX0hCdk9Pd2NmVkJVN2RFMWFiRE5qZGNWTmRxVk5QekZXQzFIMnc2eFViOHM4djlSOXpnNkNqQjRuOXcyaldfNlVKQW8zdllVOXVPYXFPdjNkbUlzb1hfeWZjOTdVS3FGQnNQUVE4YmptY0lTc1c2cnF6bnBXQk8wanBFY1BMQWNfenpBeEZIa3lSQ2ROSEFpQ1c4U0V2NTBMTndrLUNtOXFmSS1CUXQ3TQ?oc=5",
+      "people": [
+        "jiang",
+        "shen"
+      ],
+      "published_at": "2026-11-28T22:54:15+00:00",
+      "fingerprint": "6634d817214fb17d341e78f3f46a08e662e1d8ef7ce5ecd45f5c9e2b3e719b0f",
+      "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "history": [
+        {
+          "title": "【「台北人不值得沈伯洋！」蔣萬安一路領先 支持者嘆：頭腦怎麼了】 （#大表哥）",
+          "fingerprint": "496bfe03b198b03f83894efe55a62fe076064003bcd22116012aee2bad82a2c9",
+          "replaced_at": "2026-11-29T01:21:39.936092+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ce8dc24eaf423714af24ef27",
+      "title": "【蔣萬安守住台北！PTT搖頭曝「金身破了」：2028總統恐無望】 （#大表哥）",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQSmdmcnlOSjFyLUVmVl9sZy0wMm5YbW9xQjdiSnVBaE1VNlJGWUYtQ0NDS3BTM3lPTFFJRFRGcmc2b0ItbEVhZmJyWkhPMm1TVS1TUlE3NEN1RjZXUzlWNlc5Rk1CTU96Tm9VcHlfVC1TaEd2ZFlaazVJWGJYYVEtTk5nZ2xxX1BySkFhRGF0Sm95cUd2VGxrVmdtd3NkU3BHaEtnLTc0TEhwUE8zRC1mZlBkOTJlR0V3cnlzalE4a2tOS3pkYXF3ejFlejFOX2RWYUswejV4NDJzWVk4N0RjWHRieEtKTm5PeEhEcUtRZ19ZTjBWZk9INzlSd0VHMTFWVWoyenJwSTQ2WVBuZ3JsNTNjYTNYdmhYa3NVUmozWE1UN2pTc3RaMmQ5bnZONm03N3dYRVF2U3pBQkNFUGxvR1hLWGdKZzdLNDBhaFVXSzZQemdDbWZuaDA4d3UzcjRWd3R2WkhLZ3NPaFJHaVhZcEx2UjU0SHdlNVc0?oc=5",
+      "people": [
+        "jiang"
+      ],
+      "published_at": "2026-11-28T22:50:08+00:00",
+      "fingerprint": "48f4f2db9ec559395479bf4d9dfbe356ec09e9205af7c4193e2f0bb1b22d44b6",
+      "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "history": [
+        {
+          "title": "【蔣萬安守住台北！PTT搖頭曝「金身破了」：2028總統恐無望】 （#大表哥）",
+          "fingerprint": "7124cb00959e7614762dfe437888b103f086767f3ed6b26bb6b67f5dbb762ac7",
+          "replaced_at": "2026-11-28T20:13:13.239702+00:00"
+        },
+        {
+          "title": "【蔣萬安守住台北！PTT搖頭曝「金身破了」：2028總統恐無望】 （#大表哥）",
+          "fingerprint": "984530794ebcd3441cbbe48db2d78f16e25f938d2fa6dabcb3481b46ad02f1d5",
+          "replaced_at": "2026-11-29T01:21:39.936092+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ec76b32f1bad132c6d6c4e37",
+      "title": "台灣「九合一」選舉分析：沈伯洋「洋流」為何仍不敵蔣萬安？",
+      "source": "DW.com",
+      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxORmR1bjlDYnFjZHgxaWl6RVlNTkZvT0xQXzFvbVh2Zm1TUVE2MFdWZ2tkWEEteDNNdjVrZ1ZrVVFrMTRIY2RLTjh5cUJqU0xObE1seVlXdUpYbDZNekNmZEdVVEdxb2E1MmxpZDRUa0hrQmEzLVRhTkNIT0gwaWxLclQ0WTVjN0RiX0VZNkdlR0xpRlB0ckQxNFlsQ2RsNzdVenp1LWM5cGxCN1lRYWV6STdJb3VMOFRIN01wa3R0QjhOdXZaSlZFX1EyckxNTkNUVnY3d1VNUDh5b19yNmtmZmlEMUZHbHNfV1k0ekR6Y2tHMEFCV25LZDNBemtvcC0tck16VXg4UE9zendHdXZUeUdSMDdlSHZ1WjFLZkhLQWxWbkJ6UzI3RWNtLUdDNVd2TTd0NEdHVjN6am9Ubi11SzBrVjlLN2tSTURPY281bF9POU9nbEVj0gHXAkFVX3lxTE8zOEItMnlSeUJpQ0hiLWFqR0ZhSUM2NnRqb0VIYlRMMlRodTRpMEc4TUVPVmRmRWswRFZtLVlEd1ZyV2QxRUd6M3I0R0VDN0pwbFJzdkd1SEZra0xMekJEYlhsM0JLaDFrRFBUWVlLYnk2ekVweGtxUl9tV3hFeTN6VlBuOEVVb1hscENDaXVIT2tCUEJHbFMtOWxfWGk5MEtpTjF3aEpENm02aU1xbVdaY1gyRE9kbmhKLU9CYngybmtyWVpjUmN5bE5kRGlyUlFfS2V2eXRwM2gtRC1CLU00UlM2RTUxVnhBbzU4aUhtX0hHeGNJLURQdkg5MlFvSllUUWdCY2JxR3RrRUdJZVRyME83MFlDbmJ4dDFBT3JRa3JMT1lRZG54X3BsYi1qNF8yVElxczljRnJ6UzRkNVNSOFFqWTdIQVhwQ3U5YU9zNGpoQW52eFU?oc=5",
+      "people": [
+        "jiang",
+        "shen"
+      ],
+      "published_at": "2026-11-28T18:51:26+00:00",
+      "fingerprint": "896451bdff4df7fdaeed144d0b65b36e3be3fab5d265a6a58ca2212830544dce",
+      "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "history": [
+        {
+          "title": "台灣「九合一」選舉分析：沈伯洋「洋流」為何仍不敵蔣萬安？",
+          "fingerprint": "f4ccfbe8b7b86253ab924f70ab70aea060c71096cba9012eb8e3b36a2610bc45",
+          "replaced_at": "2026-11-29T01:21:39.936092+00:00"
+        }
+      ]
     },
     {
       "id": "12145c03b573fa04b6d277b2",
@@ -78,6 +204,21 @@
       "history": []
     },
     {
+      "id": "cc5faa9ad62eeb7e15df9f66",
+      "title": "台灣「九合一」地方選舉順利落幕：沈伯洋承認敗選 蔣萬安連任台北市長",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BeXFIZlV6S0U3M1hNSTV3UFg4UnhHc2cxcVRwWXY0Wjlic1lUVTlVTjk2TWhWOTAzSm16NXRSMjQwa3VaTllEazZBcWxmekk5cEEtUFNDTTRiUDFGZU1nTXN5Z3Z5MmPSAWxBVV95cUxNYUxUS2lvQ1NwZzRYemtIUHNwRWhpbEtoOS1yM21CQ1lMMXRTdkdHd2t4WU1FQkxmeWxTNjg3czJzaUhVX1pid3kzRHQ1X3JpdFFDZ3BBSEwyTVF1cnZJb0xEQkRkSERWbjZsRmo?oc=5",
+      "people": [
+        "jiang",
+        "shen"
+      ],
+      "published_at": "2026-11-28T18:29:28+00:00",
+      "fingerprint": "d032a8f420b2faa37d011f6fb4f8618e620146a93a9a71b3425dc01d135f04ba",
+      "first_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "history": []
+    },
+    {
       "id": "e9a1f2d1c055b43b1955dc73",
       "title": "【快訊／賴清德不捨擁抱沈伯洋！ 大讚表現傑出「打得是何等漂亮」】 （#大表哥）",
       "source": "Facebook",
@@ -90,63 +231,6 @@
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
       "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
       "history": []
-    },
-    {
-      "id": "03d7df1449c2061914d2a3b7",
-      "title": "【快訊／沈伯洋承認敗選「我輸了」 呼籲支持者一起祝福蔣萬安】 （#大表哥）",
-      "source": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxPYUwwbnYyRnJ1V041LVRyQ290X3RPRXBveXVYbXN4eHdHYzhmbU1FVHRFcGRhNXNXdW5JQUVaZTg0ZDlId0JVVEo0U05ob3dleXg2bGxWbEFnUkJqbXFOVmlrMDA0NVl2UVo2cl9UMXdySjIyUEZ6dmRZMEs5MENValRRb3lwbFhBa0x1UDJhQjBVSWFOdUo4ZEl0SGNnUms4VEdJWEZHWnlHZno0ZkdNMEltTW9HOG01eUxzdG9ibWFXdDdMMUlTcDhPUnBtZ2FKY1U4elZhUUhsTWtyVzRvUG44ODZiM0lJb0w5U1I1eDVWZzkzUWtZdmlYa1lEeWZST2s1OHhvc1N0TjlSS0oxSjNtQnRldmtsbHJUUlktdXpwTVJGUVhQQUxRZWg5RnFJcFVLQXNaQmVtWWhVN2tYR1hGZFRKZXh2TWRsb3gxVVNyRV9kOXNnZl9JamFnR3VqVmxWNzBFR2V2U2xQYUdvY1EwcmU0OGpMZGxGS3Z0ZjdIdXVuZU5kaVlyM3N2STVMell0OUdicHZnU2hudXVCaDhXRVBlbDFMQU93Y2xoZw?oc=5",
-      "people": [
-        "jiang",
-        "shen"
-      ],
-      "published_at": "2026-11-28T17:57:26+00:00",
-      "fingerprint": "301b6e400da769b186bf8d5301e6a5bf04b3f1622b17d0a8b4ea64d9c27ebb7d",
-      "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "history": [
-        {
-          "title": "【快訊／沈伯洋承認敗選「我輸了」 呼籲支持者一起祝福蔣萬安】 （#大表哥）",
-          "fingerprint": "bfce6e6e3fd0a03a36c5e64f5d145b7d2330d0df4f23e72ca9800521c800d90a",
-          "replaced_at": "2026-11-28T20:13:13.239702+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ec76b32f1bad132c6d6c4e37",
-      "title": "台灣「九合一」選舉分析：沈伯洋「洋流」為何仍不敵蔣萬安？",
-      "source": "DW.com",
-      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxORmR1bjlDYnFjZHgxaWl6RVlNTkZvT0xQXzFvbVh2Zm1TUVE2MFdWZ2tkWEEteDNNdjVrZ1ZrVVFrMTRIY2RLTjh5cUJqU0xObE1seVlXdUpYbDZNekNmZEdVVEdxb2E1MmxpZDRUa0hrQmEzLVRhTkNIT0gwaWxLclQ0WTVjN0RiX0VZNkdlR0xpRlB0ckQxNFlsQ2RsNzdVenp1LWM5cGxCN1lRYWV6STdJb3VMOFRIN01wa3R0QjhOdXZaSlZFX1EyckxNTkNUVnY3d1VNUDh5b19yNmtmZmlEMUZHbHNfV1k0ekR6Y2tHMEFCV25LZDNBemtvcC0tck16VXg4UE9zendHdXZUeUdSMDdlSHZ1WjFLZkhLQWxWbkJ6UzI3RWNtLUdDNVd2TTd0NEdHVjN6am9Ubi11SzBrVjlLN2tSTURPY281bF9POU9nbEVj0gHXAkFVX3lxTE8zOEItMnlSeUJpQ0hiLWFqR0ZhSUM2NnRqb0VIYlRMMlRodTRpMEc4TUVPVmRmRWswRFZtLVlEd1ZyV2QxRUd6M3I0R0VDN0pwbFJzdkd1SEZra0xMekJEYlhsM0JLaDFrRFBUWVlLYnk2ekVweGtxUl9tV3hFeTN6VlBuOEVVb1hscENDaXVIT2tCUEJHbFMtOWxfWGk5MEtpTjF3aEpENm02aU1xbVdaY1gyRE9kbmhKLU9CYngybmtyWVpjUmN5bE5kRGlyUlFfS2V2eXRwM2gtRC1CLU00UlM2RTUxVnhBbzU4aUhtX0hHeGNJLURQdkg5MlFvSllUUWdCY2JxR3RrRUdJZVRyME83MFlDbmJ4dDFBT3JRa3JMT1lRZG54X3BsYi1qNF8yVElxczljRnJ6UzRkNVNSOFFqWTdIQVhwQ3U5YU9zNGpoQW52eFU?oc=5",
-      "people": [
-        "jiang",
-        "shen"
-      ],
-      "published_at": "2026-11-28T17:44:49+00:00",
-      "fingerprint": "f4ccfbe8b7b86253ab924f70ab70aea060c71096cba9012eb8e3b36a2610bc45",
-      "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "history": []
-    },
-    {
-      "id": "dc6c1762eb5ae31a6cb1e80b",
-      "title": "【快訊／沈伯洋認了敗選致電蔣萬安 「有很多的市政建議可分享」】 （#大表哥）",
-      "source": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQMzVkOVNCUW0xUVFJS19jUTFKWk5qQUJlTzZFajN5YmV3bzhSeTNpT0JCYUQyc1JxaTBTVzZWNFB1eFhrWFVHeWNyWEIwdzdoUWNXeGozVjlTZHprd1lNRlNvYVk5Q1Z3MFZ0bDdDeGNuWDJZVlRUUC1lUnhxZGluLXM5S1d6V2hubE91cFF0OWhydnRXZjZCWnNsZmRMOFZVLUhNWkpWRUtVNjJ5cGZhVjJXRW1HbldzVWo0NjMtV2RseUFoSEJFS3FVRldXcnNGQnlxQzc5YTdLeVgzbHhqSFk0QzFxTllmVzcwODhSZmU5bHBHMHZ1eW80Vk1oZXozN281WmJTcjBlMV94d0VVWnI5Z2ZLQXRCNnBRY0d4UklzTHBZOE8wX2hUV1g4QUxKcTBjMThGSWN3Nnl2UVJsQUJtLUtwa3lWY0JVV2hidldySTBGSU0yZHJ3YjBXa2h3aE12ME95eDlULTBhU0xlWGxFQ3ktdnpOQktxbTk1QXR6eW9NXzlXTTRBX0ZCZjkxQ00xSXR0X0x4bW8zSi1xNGplc0U5bzdQSWlrRlZBeTVjNDhYeGhMb09SSQ?oc=5",
-      "people": [
-        "jiang",
-        "shen"
-      ],
-      "published_at": "2026-11-28T17:38:03+00:00",
-      "fingerprint": "f3d4b7f2a2abe051dc74c0933c4fb341e8f88cb083729facc900d0c62d72817a",
-      "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "history": [
-        {
-          "title": "【快訊／沈伯洋認了敗選致電蔣萬安 「有很多的市政建議可分享」】 （#大表哥）",
-          "fingerprint": "3ca739e769f7ba1644eaf64a7dabe3217c3a256be5165ad8116c13496ee0f8fd",
-          "replaced_at": "2026-11-28T20:13:13.239702+00:00"
-        }
-      ]
     },
     {
       "id": "ce461b311da3ed1eb3964ffc",
@@ -177,26 +261,6 @@
       "history": []
     },
     {
-      "id": "ce8dc24eaf423714af24ef27",
-      "title": "【蔣萬安守住台北！PTT搖頭曝「金身破了」：2028總統恐無望】 （#大表哥）",
-      "source": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQSmdmcnlOSjFyLUVmVl9sZy0wMm5YbW9xQjdiSnVBaE1VNlJGWUYtQ0NDS3BTM3lPTFFJRFRGcmc2b0ItbEVhZmJyWkhPMm1TVS1TUlE3NEN1RjZXUzlWNlc5Rk1CTU96Tm9VcHlfVC1TaEd2ZFlaazVJWGJYYVEtTk5nZ2xxX1BySkFhRGF0Sm95cUd2VGxrVmdtd3NkU3BHaEtnLTc0TEhwUE8zRC1mZlBkOTJlR0V3cnlzalE4a2tOS3pkYXF3ejFlejFOX2RWYUswejV4NDJzWVk4N0RjWHRieEtKTm5PeEhEcUtRZ19ZTjBWZk9INzlSd0VHMTFWVWoyenJwSTQ2WVBuZ3JsNTNjYTNYdmhYa3NVUmozWE1UN2pTc3RaMmQ5bnZONm03N3dYRVF2U3pBQkNFUGxvR1hLWGdKZzdLNDBhaFVXSzZQemdDbWZuaDA4d3UzcjRWd3R2WkhLZ3NPaFJHaVhZcEx2UjU0SHdlNVc0?oc=5",
-      "people": [
-        "jiang"
-      ],
-      "published_at": "2026-11-28T16:48:22+00:00",
-      "fingerprint": "984530794ebcd3441cbbe48db2d78f16e25f938d2fa6dabcb3481b46ad02f1d5",
-      "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "history": [
-        {
-          "title": "【蔣萬安守住台北！PTT搖頭曝「金身破了」：2028總統恐無望】 （#大表哥）",
-          "fingerprint": "7124cb00959e7614762dfe437888b103f086767f3ed6b26bb6b67f5dbb762ac7",
-          "replaced_at": "2026-11-28T20:13:13.239702+00:00"
-        }
-      ]
-    },
-    {
       "id": "f510cb17c2fd032924f0f374",
       "title": "【快訊／一路領先沈伯洋 蔣萬安確定20：00發表勝選談話】 （#大表哥）",
       "source": "Facebook",
@@ -212,17 +276,31 @@
       "history": []
     },
     {
-      "id": "fa07ea7f9ca4fb23bbc5b510",
-      "title": "【快訊／台北市長最終票數出爐！蔣萬安掃78萬票當選】 （#大表哥）",
-      "source": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQUXdmTnROVkhyM1poX1RrVG9TelRlZFo0Y2d6S0h0ZTg1TGJTRlZ4Sk16RG9lcUZ2OEM2cVdBYlhObHF0Q19zdXZNME81Y0p3cHJhbmstN0thdVFrcUMwNmVvalZyVmltSUpqTVl1aHNSMEdvTy0wR2V5N3ZGTnpwMDIxUmxZWXRkNEU3QWxFNGtLYmFjMGlmTDVXdHJCeU5MVVl1cXBkU0x1NGNFU2lKX3VPc1Voa1hIV0FJcmVKaFdjWklnLTJlbXZ5VXlyY3ZyX2VrNkdTQVRvb3Yza096bWh3bmwzZGlNZEI3cy1TSC16YkZQZ3F1OVAyNUtldmxhVkxhSV9mZkEybkF0emk0emo2YXFzaG1oSldLQ1cyeHcxOVFMT3BwWG5ObDlxQkY5b0RLTGdrdFM1aXFKMTV4R1BBMXFxRGRkWmN4NUh5VURvb0VfVFNTTll0b3RBV1B3YjhjQjljdVZscWRhdW1HNklOd2xnN0dqZXlpY3oxZ3Y?oc=5",
+      "id": "8451f768dd84c544dc3d6066",
+      "title": "沈伯洋敗選Threads湧崩潰文！小水滴放話要搬回中南部 網友嗆：慢走不送 | 蕭宥宸 | 新聞",
+      "source": "Storm.mg",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrYWplVnhqSy1XanRhcnNLSFYxM2EzOVJ5bGpnY2syenhnLUQxYXZPR3FYNEktV092R2RlQm44UFdYQnNtR0RoZzZtVzhrZw?oc=5",
+      "people": [
+        "shen"
+      ],
+      "published_at": "2026-11-28T16:18:00+00:00",
+      "fingerprint": "912e8f4939555d09c6f1ea80512901c2f639d401ef41b737bd20dd6bb5d21cd5",
+      "first_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "history": []
+    },
+    {
+      "id": "8605495e53d9bc2b3fe3627f",
+      "title": "台灣「九合一」選舉2026開票直播：蔣萬安台北連任 藍綠六都市長平分秋色",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aZDdVZ2c4RUEwRkstdFJiY1hhNU1hYzdhbGpXcHdvZnROQlRSTlljbmdtUTlsbzBHYjRiOElFMzVmV2NEeWtpcVI0X1d0UXk2aUtvTUZFekdpdEZJbms0UFJfZHZaaDTSAWxBVV95cUxNcFVRV3l4a1FUYms2aW1pbzc2VFdqd2NTTVZYOFlOcGRjR24zdGl2TFFhTy1IVmR0VExPVm5ja0dxcFVOajY2NUFDWm1BZlVHUWtQZzhPNXJMT0E5WnhTUVQ5dUY2NWVrTVNoVGg?oc=5",
       "people": [
         "jiang"
       ],
-      "published_at": "2026-11-28T15:43:23+00:00",
-      "fingerprint": "31dce699e08e94154a526dd95533b0235214d78c8be401a2878d7c2d91c2a5fe",
-      "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "published_at": "2026-11-28T15:45:57+00:00",
+      "fingerprint": "4ac98bd7aefc7c10f320344f67df787cf382180d13a1041c79d99f5fa13d613f",
+      "first_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -237,7 +315,7 @@
       "published_at": "2026-11-28T15:28:00+00:00",
       "fingerprint": "5f0ee79cda6a5a66a4daed7da6f41a402d2df9840b2cfa46868047d1c55e8e91",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -251,7 +329,7 @@
       "published_at": "2026-11-28T15:25:00+00:00",
       "fingerprint": "0b53e53e6f19cf3caa2bb65004552cf07ea2d35f72f5920e74a2207032d01807",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -270,6 +348,20 @@
       "history": []
     },
     {
+      "id": "3b6857bf207df0cf6def6f72",
+      "title": "【徐巧芯喊「蔣萬安連任就要染銀白髮」！一票人敲碗：想看新髮型】 （#大表哥）",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxOZUNoeDE5S0k2dDJpZ3IzRlR6S3pTVmRqYWd6OTVIRXA1MUhnTVJWaTItN2wwTVE5Tjd4a21Sd2pCSmxPVC1iVTdxZVRUTFNmRnRCSjYxaWJNUmd3eldXWmxCdmt5WkN5MUZjVE5yaE5ZQktobTNPbEFObHVJQkVKTGs2THpwblVOMUpjeXhwTUVycVBGWl9DSmpSSzNsMFZMWm9vQWswSEVzQmNRVEY2UHFXdWprV2s0UlV0QnFSN01qcnpCWm9haGY1em5mVC05S1dtOU5KY1dVV1dSU0JhMlJkdzFWWmtfVjdReTlzWlJGWGlfQTJXeUtfZ1JOQlU2LUlvQ0VYTkZiNF9PWXhYYU9BdlU2M1A0MjdUQmc2WnB1MnZVaXV3dFBhUDhadGlTU2FwNlJ3VnlZU0ZVdDJ6NF9UcFJ5NFpfNVBYejQ3WE1wYUlteTBBdXFuOWVFdWFqN1duZmN5OXZwUzAwTmdIX3VUZGozSWZiSk5XNV9aTlZQOGM2WFBlbWRERVh4ZHB4Vk9BYy1rSHh6T2VzU0Q1MF8wQTdDeVc2Mk9UbGZWb0lSZkozRmtRZ1FB?oc=5",
+      "people": [
+        "jiang"
+      ],
+      "published_at": "2026-11-28T15:00:46+00:00",
+      "fingerprint": "c803dabfdff077290a8e57b53bb4a5b463ccd2b5b5733b4745d3a31c011b294c",
+      "first_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "history": []
+    },
+    {
       "id": "89e73e2ec29637d4361f11a7",
       "title": "蔣萬安明12區謝票大車掃 誠摯感謝市民",
       "source": "Rti 中央廣播電臺",
@@ -280,7 +372,7 @@
       "published_at": "2026-11-28T14:58:40+00:00",
       "fingerprint": "0007eff7b23d2a780db9e02b7d5226bdf98465150c37e7e9c9106e1574a8ace8",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -310,7 +402,7 @@
       "published_at": "2026-11-28T14:33:49+00:00",
       "fingerprint": "739a5d9fb21d86c3811fd823f76d1d02db1f56d2f8ab1dad4720bfb777fe269d",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -326,6 +418,26 @@
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
       "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
       "history": []
+    },
+    {
+      "id": "fa07ea7f9ca4fb23bbc5b510",
+      "title": "【快訊／台北市長最終票數出爐！蔣萬安掃78萬票當選】 （#大表哥）",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQUXdmTnROVkhyM1poX1RrVG9TelRlZFo0Y2d6S0h0ZTg1TGJTRlZ4Sk16RG9lcUZ2OEM2cVdBYlhObHF0Q19zdXZNME81Y0p3cHJhbmstN0thdVFrcUMwNmVvalZyVmltSUpqTVl1aHNSMEdvTy0wR2V5N3ZGTnpwMDIxUmxZWXRkNEU3QWxFNGtLYmFjMGlmTDVXdHJCeU5MVVl1cXBkU0x1NGNFU2lKX3VPc1Voa1hIV0FJcmVKaFdjWklnLTJlbXZ5VXlyY3ZyX2VrNkdTQVRvb3Yza096bWh3bmwzZGlNZEI3cy1TSC16YkZQZ3F1OVAyNUtldmxhVkxhSV9mZkEybkF0emk0emo2YXFzaG1oSldLQ1cyeHcxOVFMT3BwWG5ObDlxQkY5b0RLTGdrdFM1aXFKMTV4R1BBMXFxRGRkWmN4NUh5VURvb0VfVFNTTll0b3RBV1B3YjhjQjljdVZscWRhdW1HNklOd2xnN0dqZXlpY3oxZ3Y?oc=5",
+      "people": [
+        "jiang"
+      ],
+      "published_at": "2026-11-28T14:21:45+00:00",
+      "fingerprint": "ca8934b8ed1e0f6aec00b7529e8e4dff0c3dc6e8d28376e7f5c60212a6c21eae",
+      "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "history": [
+        {
+          "title": "【快訊／台北市長最終票數出爐！蔣萬安掃78萬票當選】 （#大表哥）",
+          "fingerprint": "31dce699e08e94154a526dd95533b0235214d78c8be401a2878d7c2d91c2a5fe",
+          "replaced_at": "2026-11-29T01:21:39.936092+00:00"
+        }
+      ]
     },
     {
       "id": "388d8198b7733e193b8bcf4c",
@@ -359,7 +471,7 @@
       "published_at": "2026-11-28T14:20:47+00:00",
       "fingerprint": "f3d71803a66882063da5fcb35cf71f1b509fd46f222fca18d098c758a0d1ccd2",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -373,7 +485,7 @@
       "published_at": "2026-11-28T14:20:00+00:00",
       "fingerprint": "e27143c0da402fee4d0dd4c4b48caba7d49c3f9b0694a05b534822679f24bfea",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": [
         {
           "title": "不斷更新／蔣萬安得票超過55萬 沈伯洋暫時落後",
@@ -393,7 +505,7 @@
       "published_at": "2026-11-28T14:20:00+00:00",
       "fingerprint": "1e55da720e4ddc9b17a49d69f68d041d6eb920fc7aac00832be5e0e6e9470fd2",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -407,7 +519,7 @@
       "published_at": "2026-11-28T14:11:03+00:00",
       "fingerprint": "e16812db53b4b1ffd80eb20da9cb0faead3b9b3e91f2c5c16991ea4f4e625e58",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -465,21 +577,21 @@
       "published_at": "2026-11-28T13:52:00+00:00",
       "fingerprint": "e799dc6492756c75860415c195f01b940bd0635878523ad90206a8c803b9b116",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
-      "id": "87745136ff80b95bdd4822ea",
-      "title": "野島剛：沈伯洋受歡迎的祕密 台灣人的「我的推」",
-      "source": "天下雜誌",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTQkdtQ3ktM01wRWhGTFZ2UVBYM2x3RFdnV053UnBDa0pxWk83WWMxYThfSnFZRXlvMVpnUll1SXZrd1YybzU5OFRTMlNvUQ?oc=5",
+      "id": "84a6d52cf080e6f3ef57dc60",
+      "title": "洋流帶起綠營氣勢最強母雞沈伯洋雖敗猶榮| 政治",
+      "source": "中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oUVlYYkVVUGNvUFdKdkkzcGs2dW4yUmNOakFRLXEtM1JRQ2JxOV9QVXp1ZkljZHFOSVoxOTRObzRNZ3FNS1pYck5FSXNBWXE4V0liVHlqOWJkTHcxLXMw?oc=5",
       "people": [
         "shen"
       ],
-      "published_at": "2026-11-28T13:48:00+00:00",
-      "fingerprint": "c363b76b20a4a779ab70dba29280750f8e73fc76d5a04bf03c2a73e1916af514",
-      "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "published_at": "2026-11-28T13:50:00+00:00",
+      "fingerprint": "9cfebbfa53b86f6088317f8fdddcc8b89eb6632f9921fddeebf847b8803356cb",
+      "first_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -507,7 +619,7 @@
       "published_at": "2026-11-28T13:33:00+00:00",
       "fingerprint": "24bde5132b82b2859af20d1711cbe054d61ddc0be2a269196a89bc0e0e81af33",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -521,7 +633,7 @@
       "published_at": "2026-11-28T13:31:00+00:00",
       "fingerprint": "2a2c4ca07be7b25518f05f5aa83a32d4a808c80060137929b15e927ba421094b",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -535,7 +647,7 @@
       "published_at": "2026-11-28T13:26:00+00:00",
       "fingerprint": "19447b33f3e0cfc110d58af0ee392b845321bce6365a8be9ef3e17f033e297be",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -549,7 +661,7 @@
       "published_at": "2026-11-28T13:20:00+00:00",
       "fingerprint": "660212b543910da239ad54b073d6cb28e3016d797d704c5776335bb87c83229f",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -564,7 +676,7 @@
       "published_at": "2026-11-28T13:15:50+00:00",
       "fingerprint": "02e1cc4e3f81a67c87c705a9ea8dfd71c3cee71f2a381dae13ec79a2abc5a6d5",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -578,7 +690,21 @@
       "published_at": "2026-11-28T13:13:32+00:00",
       "fingerprint": "532f276c054bd7e305a5aeb0c4a43efa7e9b8169d28cba3f5b52a395570f091d",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "history": []
+    },
+    {
+      "id": "4909d85742a5b05c85def06f",
+      "title": "沈伯洋敗選！4位「超級小水滴」賭盤重押慘賠1303萬 網紅酸：被戴立安民調騙了 | 張庭維 | 新聞",
+      "source": "Storm.mg",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5hR0dQSm14U2JCOWVLYnRzSFhMSEx4NTZDMm5QbE1GaVdUangtRHd2bmRlTEFDcFptZk5tQkdNUXhseEFuY1c5RmloODNMQQ?oc=5",
+      "people": [
+        "shen"
+      ],
+      "published_at": "2026-11-28T13:13:00+00:00",
+      "fingerprint": "5b92263fc6196308b8383ceec024115025107ffa7905d6aeaea4568e20bc51a3",
+      "first_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -592,8 +718,29 @@
       "published_at": "2026-11-28T13:10:00+00:00",
       "fingerprint": "5b849e8d807dd0c3d68485f423857b2c08588327a3df4e1ef0a75123feb6a2ff",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
+    },
+    {
+      "id": "26211573a345340139da710e",
+      "title": "「台灣民主仍是贏家」：沈伯洋宣佈敗選 蔣萬安連任台北市長",
+      "source": "DW.com",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOMzNIVlZtVG1TUU1GRnRIdU1XaWFEZHR1Y0lMS3hMeU5DTC1FUzdpdVpjNWg3WmlaR3BwUUNrRXhZRU44VHFOZXo0YkYzUVRIV1hfUUlvU2x0ZWtlRXBtWmUxb1F3ekkyU3hMUnlTZktiZU9Db3FneXNFN3J6eHE5MmJ3SDdGTWhaMlZBeFZjd1JibkpnQ1R1WVBsdVJOT19nRF9scUtzaURCTmhXYWNMemRzUlhzY2hiRWVnamJDVDh4WUdSem5OTzBFcUlsMklqNWZmWWpsZ1lONmxfREQ5UWp2M25yZm04RnlXMldrcVRXMU1ueVBydXRRZDNkamRlbzZMWmRpZk54OFhaeHhid2NnZTAtZkpNNzRfcmJobzJiMnRxVnE4LWNLbTNSZDhycEJmZGFyNA?oc=5",
+      "people": [
+        "jiang",
+        "shen"
+      ],
+      "published_at": "2026-11-28T13:08:30+00:00",
+      "fingerprint": "ba455936d64b437cba557590e9225ab90e14b133a01fea78af779d340c3666b1",
+      "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "history": [
+        {
+          "title": "「台灣民主仍是贏家」：沈伯洋宣佈敗選 蔣萬安連任台北市長",
+          "fingerprint": "b623f95fe48caab0ef4b656261c5a96a6c46f38aaf1d67d026af3f64bc1103b8",
+          "replaced_at": "2026-11-29T01:21:39.936092+00:00"
+        }
+      ]
     },
     {
       "id": "5285fc5fa9bed2cee56fd440",
@@ -620,8 +767,28 @@
       "published_at": "2026-11-28T13:02:23+00:00",
       "fingerprint": "b5e39a5c89c92f43fa764880a58c82565ebd13e765820505bdcf888ab9174ffa",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
+    },
+    {
+      "id": "df892eb28e8e6b6c74138a96",
+      "title": "台北市長選舉／總統：沈伯洋打出漂亮一仗 盼支持者團結勿喪氣",
+      "source": "Rti 中央廣播電臺",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRWHo3Q0NVUGp5a3BEaEVubE9DYS00VkpFNDM5STJSWFZ6TEo4NklkbnE1Y3NxZjltZmdTMzlCY1QyWl8tQUp2cTJuNThJVnJEb2N6WWlERmc?oc=5",
+      "people": [
+        "shen"
+      ],
+      "published_at": "2026-11-28T12:54:23+00:00",
+      "fingerprint": "855a1c972e99a396b1eebe3677d2e5718352adeb9407c90348988b7296c1ca11",
+      "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "history": [
+        {
+          "title": "台北市長選舉／總統：沈伯洋打出漂亮一仗 盼支持者團結勿喪氣",
+          "fingerprint": "359636976f708d96b9e9b9848a071edfaad11f3927ba2d43246a7f83c8e69179",
+          "replaced_at": "2026-11-29T01:21:39.936092+00:00"
+        }
+      ]
     },
     {
       "id": "a65f9c6dbafedb5aa11b6253",
@@ -637,6 +804,26 @@
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
       "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
       "history": []
+    },
+    {
+      "id": "0546b1ff53a74a1e383f3c0b",
+      "title": "台北市長選舉／成功守住首都 蔣萬安承諾檢討施政、採納建言",
+      "source": "Rti 中央廣播電臺",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oUEk5T1BMakhlZWNDYnJVbkhBNnJzZUU1MVRLbi1GRXQxMGZzUGdwTlhGQlVJQzhvX0JxOVh2Sk5hcUtXelpSRlZ4Um9aeV9uOTVZT1BsSXY?oc=5",
+      "people": [
+        "jiang"
+      ],
+      "published_at": "2026-11-28T12:50:48+00:00",
+      "fingerprint": "507d729c14658c260a65d46d7f69de8bfcfbabe3ddd578490786e7a84f9f7023",
+      "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "history": [
+        {
+          "title": "台北市長選舉／成功守住首都 蔣萬安承諾檢討施政、採納建言",
+          "fingerprint": "61647d6504999d94cdac7aecae06e2416cf917a07eed9a93e376991ff132d006",
+          "replaced_at": "2026-11-29T01:21:39.936092+00:00"
+        }
+      ]
     },
     {
       "id": "9c00630e98d27080183bdfba",
@@ -664,7 +851,7 @@
       "published_at": "2026-11-28T12:40:00+00:00",
       "fingerprint": "08ebf0d56830e9835bad24f13612d1ea2928ca2e170c8249272203197da59e63",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -708,7 +895,7 @@
       "published_at": "2026-11-28T12:33:00+00:00",
       "fingerprint": "b92c39cb19f15036fded8b616640feacf0520efd5f401c31d28b3588370318fa",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -723,7 +910,21 @@
       "published_at": "2026-11-28T12:31:13+00:00",
       "fingerprint": "12ce6446f05f6368152e117a6fcc299e61a027095b0068366b4e897f634e809a",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "history": []
+    },
+    {
+      "id": "160fd22520e867648ce71762",
+      "title": "蔣萬安緊擁太太石舫亘 勝選爆哭「謝謝我最愛的人」",
+      "source": "台視新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSME8zajBqcnNQajdPYldxNEdpLWtpQmkyRXZFbDlxaTlkY3RVMHVCZlZVNzRVcjBpcEoyaG9qV2EwMVZNTElpOHp3a2tJQ3RJQW13bG9PRQ?oc=5",
+      "people": [
+        "jiang"
+      ],
+      "published_at": "2026-11-28T12:29:44+00:00",
+      "fingerprint": "cb04d2626bd23fe07f3d5eb6a56bfee0133328e1f31718c6da189631f2a30de2",
+      "first_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -737,7 +938,7 @@
       "published_at": "2026-11-28T12:27:00+00:00",
       "fingerprint": "4e1efcdee01d341378cd18bc340164d9cbc48a2fbdbfc5383259b2b8f5d084e7",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -752,7 +953,7 @@
       "published_at": "2026-11-28T12:18:00+00:00",
       "fingerprint": "2b97af3757b081ef7d3429db738d3999d1fb44a4bec23228be462002889a2e2c",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -766,7 +967,7 @@
       "published_at": "2026-11-28T12:17:41+00:00",
       "fingerprint": "745e812aba4f100f1b42bbb8a99321bdc10207c984d884639b960b4766ee355a",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -780,7 +981,7 @@
       "published_at": "2026-11-28T12:15:00+00:00",
       "fingerprint": "1010a7daca43846da84f3c0c66890efbcb90c10eea17cdc2064eee483b00707f",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -810,7 +1011,7 @@
       "published_at": "2026-11-28T12:04:00+00:00",
       "fingerprint": "1e7d168de30a317ec334fc43084423334eebd6ca5f8d0d76e8e8a66d4ef39168",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -824,7 +1025,7 @@
       "published_at": "2026-11-28T12:03:30+00:00",
       "fingerprint": "4f29323660d9a54b235a8b1ea7dcf5199f20755994b79cbcb064c9ba4bbfcbe8",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -941,7 +1142,7 @@
       "published_at": "2026-11-28T11:52:00+00:00",
       "fingerprint": "5a836d4ba8af3ba6528f11022455fbc86773b0693c6f072fba02667c37e7e8c9",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -956,7 +1157,7 @@
       "published_at": "2026-11-28T11:50:00+00:00",
       "fingerprint": "67080355fb7420a382d8ce5fdfb6399c716c53faed1fc605482908ced0c97e50",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -985,7 +1186,7 @@
       "published_at": "2026-11-28T11:47:46+00:00",
       "fingerprint": "2424e7473e349f27f7a4989e9940ad285e66b132e8bfd9586ff226859d78c91a",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -1000,7 +1201,7 @@
       "published_at": "2026-11-28T11:47:24+00:00",
       "fingerprint": "5694ca3a06739a88262a2e62526081899d2a8b4a9d7a4ff65dbd0062d6301d01",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -1079,7 +1280,7 @@
       "published_at": "2026-11-28T11:34:00+00:00",
       "fingerprint": "0d9f06f318a608ee30c0399e4f4d8b2150dfb6f615bccbfe798866cedb43e725",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -1109,7 +1310,7 @@
       "published_at": "2026-11-28T11:24:00+00:00",
       "fingerprint": "5e591ac098c4b952a07e500033efcdbc7c86713133548c7b15cec90e42758619",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -1195,7 +1396,7 @@
       "published_at": "2026-11-28T11:14:00+00:00",
       "fingerprint": "a7f116b48b60d192f00ca9dd8c8655c1637533da641f270972fb0539fdf120cc",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -1224,7 +1425,7 @@
       "published_at": "2026-11-28T11:12:36+00:00",
       "fingerprint": "de4c36207d78c26dbb3c1feeffb36ce7c0f7a9aac0103ac877ba4a2369bd9616",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": [
         {
           "title": "蔣萬安大幅領先！「最兇國文老師」老師氣喊：台北人沒救了- 綜合星聞",
@@ -1245,6 +1446,20 @@
       "fingerprint": "478bcdbb36c2de6ea2b9a88fa7432969c79546a851cc5af51711febe3f085dd1",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
       "last_seen_at": "2026-11-28T12:14:12.704189+00:00",
+      "history": []
+    },
+    {
+      "id": "771a1f34cba8d87987fd7290",
+      "title": "2026台北市長即時開票／中選會開票過半持續落後 沈伯洋晚間7時35分發表談話",
+      "source": "UDN",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CdVV4NUI1OEtWMVUzcnlwLVptNEVDYlpZYkIxSEJLQTZvWURtNHdIWVJ3NFVRcHFHMTQzZ25tUWdDcF9Nc282RWlBZy1meUYtWnNF0gFYQVVfeXFMUGRZaThzbWduYWJwMjZfYlpTcFhJaXhIT1NXT1R3X242bFVkMDdwRjBIM19FWG03a20xa0d3TnVRNzIwQW5vSWs1Rml6bUN2R2c5dll4djE0NQ?oc=5",
+      "people": [
+        "shen"
+      ],
+      "published_at": "2026-11-28T11:10:29+00:00",
+      "fingerprint": "478bcdbb36c2de6ea2b9a88fa7432969c79546a851cc5af51711febe3f085dd1",
+      "first_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -1302,7 +1517,7 @@
       "published_at": "2026-11-28T11:00:16+00:00",
       "fingerprint": "fd69b5da2a8f08f1cf1fe50d0cafe7fa0cb6ef660815b7a7d43fb2482de0a511",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -1316,22 +1531,7 @@
       "published_at": "2026-11-28T10:59:00+00:00",
       "fingerprint": "2c57c5809f526aadf0c8290dc098bf44de66f10ddc86a84dee4c2d1fd3fcb405",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "history": []
-    },
-    {
-      "id": "c0619f0ab4185e6e3768e4a1",
-      "title": "【「台北人不值得沈伯洋！」蔣萬安一路領先 支持者嘆：頭腦怎麼了】 （#大表哥）",
-      "source": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOU1lWWkU1Y1AyTDBqRWk1dGRMaThPbmNTc1hIX0FYazJlVkozMHM0UEZBNUhLZHVBb3dzZTBsWDdHZENlMUNlZllpNW1OSzNleThvUktDREdiUGFwNk1zUngtZjhtc0lzcUNjRmxpUXFLUlJCanIyUWo1cHFzWHZDVmljMURBeGlpRGdIUzlpdWw4U2FzaUNHQXBSY0ZmY2Zxa281ZFJ5bW1wNGowOThvSG9HcFhYMmIwZ25WUGRSRWZIWTg3ZzliNzFUVUZ6Yk1jWVFuemY3MlFDdmNiejdmd094MDduTkYxUW9sVk9sTzVMSnRweC1lTm03TzNQV2tUb2xjdzZad0NzMGxVSngtSjhHX0hCdk9Pd2NmVkJVN2RFMWFiRE5qZGNWTmRxVk5QekZXQzFIMnc2eFViOHM4djlSOXpnNkNqQjRuOXcyaldfNlVKQW8zdllVOXVPYXFPdjNkbUlzb1hfeWZjOTdVS3FGQnNQUVE4YmptY0lTc1c2cnF6bnBXQk8wanBFY1BMQWNfenpBeEZIa3lSQ2ROSEFpQ1c4U0V2NTBMTndrLUNtOXFmSS1CUXQ3TQ?oc=5",
-      "people": [
-        "jiang",
-        "shen"
-      ],
-      "published_at": "2026-11-28T10:50:32+00:00",
-      "fingerprint": "496bfe03b198b03f83894efe55a62fe076064003bcd22116012aee2bad82a2c9",
-      "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T12:14:12.704189+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -1361,7 +1561,7 @@
       "published_at": "2026-11-28T10:47:00+00:00",
       "fingerprint": "9054cc4f3de4b74319d436fde4fb3cde135dfaf1538a4fe7dd607b7969911ca0",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -1376,7 +1576,7 @@
       "published_at": "2026-11-28T10:46:00+00:00",
       "fingerprint": "52e7b35005fda2cbb9140396adfb4017bad806d5f2da75e1b1158785483e6dcc",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -1420,7 +1620,7 @@
       "published_at": "2026-11-28T10:43:03+00:00",
       "fingerprint": "ea77f17d1aa2a0c56d77559d49ff5e31869925b0908b9f1e8305c428955fddf9",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -1491,7 +1691,7 @@
       "published_at": "2026-11-28T10:26:00+00:00",
       "fingerprint": "0ec7ce749682133e16f992213676e72731f4ef1dafa816d171532fe65a0323ae",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -1549,7 +1749,7 @@
       "published_at": "2026-11-28T10:14:00+00:00",
       "fingerprint": "a3984613b9ea92eb91355c3701ddfd936cec0651f1feb10eef6945298d5fc19d",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -1608,7 +1808,7 @@
       "published_at": "2026-11-28T10:05:00+00:00",
       "fingerprint": "7602395ca85fed8791afaf7fc6ed0ea0e566de30ebb5ff921bd5f557e57d40f9",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -1624,21 +1824,6 @@
       "fingerprint": "c0a4c002c79e89ece3f63ff624c1b42ab3ec425e01a80fc5b095a05fec37fee4",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
       "last_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "history": []
-    },
-    {
-      "id": "26211573a345340139da710e",
-      "title": "「台灣民主仍是贏家」：沈伯洋宣佈敗選 蔣萬安連任台北市長",
-      "source": "DW.com",
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOMzNIVlZtVG1TUU1GRnRIdU1XaWFEZHR1Y0lMS3hMeU5DTC1FUzdpdVpjNWg3WmlaR3BwUUNrRXhZRU44VHFOZXo0YkYzUVRIV1hfUUlvU2x0ZWtlRXBtWmUxb1F3ekkyU3hMUnlTZktiZU9Db3FneXNFN3J6eHE5MmJ3SDdGTWhaMlZBeFZjd1JibkpnQ1R1WVBsdVJOT19nRF9scUtzaURCTmhXYWNMemRzUlhzY2hiRWVnamJDVDh4WUdSem5OTzBFcUlsMklqNWZmWWpsZ1lONmxfREQ5UWp2M25yZm04RnlXMldrcVRXMU1ueVBydXRRZDNkamRlbzZMWmRpZk54OFhaeHhid2NnZTAtZkpNNzRfcmJobzJiMnRxVnE4LWNLbTNSZDhycEJmZGFyNA?oc=5",
-      "people": [
-        "jiang",
-        "shen"
-      ],
-      "published_at": "2026-11-28T09:58:08+00:00",
-      "fingerprint": "b623f95fe48caab0ef4b656261c5a96a6c46f38aaf1d67d026af3f64bc1103b8",
-      "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
       "history": []
     },
     {
@@ -1668,7 +1853,7 @@
       "published_at": "2026-11-28T09:46:49+00:00",
       "fingerprint": "fcaf885026d3e970157c446dc18157eb4f0b83e5d38cad22dc2ee607ad179b35",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -1839,7 +2024,7 @@
       "published_at": "2026-11-28T09:07:00+00:00",
       "fingerprint": "45911d13b91af7cf9826839af85725ebc93125ca332a6942c3de2bc44e1a7319",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -2029,7 +2214,7 @@
       "published_at": "2026-11-28T08:29:00+00:00",
       "fingerprint": "741cdb81ef53fdf1bf9a5d602b3ca943fa24e257da5a4b6de8c2a3b772a63438",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -2217,7 +2402,7 @@
       "published_at": "2026-11-28T06:57:00+00:00",
       "fingerprint": "5afa42175ef7cb0ce2c9fafe8f8142b4a7d6e1d988bf204cecc8eff689de7ad0",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T12:14:12.704189+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -2247,7 +2432,7 @@
       "published_at": "2026-11-28T05:58:11+00:00",
       "fingerprint": "ad1a3a796ed066da0fc8221da0d13bc698f036dd012f9dbe9d80d6868964ef2b",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T12:14:12.704189+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -2261,7 +2446,7 @@
       "published_at": "2026-11-28T05:29:05+00:00",
       "fingerprint": "529a552cd04b1af6f621b9a387c87b91d29d7f4433e13df8b0d42893effcbebf",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T12:14:12.704189+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -2414,7 +2599,7 @@
       "published_at": "2026-11-28T01:38:36+00:00",
       "fingerprint": "fc9716eee3e1a21011e63511a3693acd4c364f1f20068180627df4e3d9b7061e",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -2506,6 +2691,21 @@
           "replaced_at": "2026-11-28T03:29:01.523263+00:00"
         }
       ]
+    },
+    {
+      "id": "49b8f639ceb4f7aee0666ba4",
+      "title": "今天投票！中天新聞全程轉播 蔣萬安、沈伯洋同時間各自投票",
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxPbERENzFIV1pjRVJqMjhHam95bVlaZUJGWWtXT1JyQlZDekU0SmhTa0M0RDI2TFppeVFqOEctZm1yRm9nS2NJYnh6LXc0RHhCZzh1aHBqQ2RyYXFrUXcxZHFhSG1uM2w3OUZRY0M0RHY5ZXZ5dloxeHd6WTBQYjZHUXk5VGFKaGFTbEF4VGZuVFl1XzVFYUxkVDc4TzVvOUFKV0tvU2xOT3FLeU9pVlp6VzN1WXBsWTh3VDVpa1VldXVhS1RtdzBkcEFCZmJWR2NBRXdTdWtiOGFTNC11QzRIVzMyQ0NWaGdObWYwODBYSl9SWUNnWWJ4czAwcEFkNHR2S1JWNnVhSlNKNUYzcWNkVmZFSDM0ME1Fc0M5NWlXckZVaTlENDY1VmNhNGFVeGlZWTd0QkNTaElPZmE2ZmdBbXRtVllqTVZteGtPUDdJOVQzM2RrV3dsTllxaEFIX1lqMDg4bVEydk4zSUlQVEd4MWV3NnFxdlp3eWV5R1lZNnU1dTA?oc=5",
+      "people": [
+        "jiang",
+        "shen"
+      ],
+      "published_at": "2026-11-27T23:43:43+00:00",
+      "fingerprint": "7cd09940c1ed3552d6fcdce96163e34d19dbabc008e58ce58ee3f041dbbd19de",
+      "first_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "history": []
     },
     {
       "id": "cc65fb41bbb8bb52ff2daa8a",
@@ -2658,7 +2858,7 @@
       "published_at": "2026-11-27T15:28:00+00:00",
       "fingerprint": "32c106532a53aed9790e92a6ee46b175229d5d49fccd1b6877dc89c9e02ed402",
       "first_seen_at": "2026-11-27T21:35:40.976164+00:00",
-      "last_seen_at": "2026-11-28T03:29:01.523263+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -2673,7 +2873,7 @@
       "published_at": "2026-11-27T15:24:00+00:00",
       "fingerprint": "64b5b21c2dcf6a9cca6f20cf3e48dc675db7bfa2230fbb794ba05c66ac2c7e3e",
       "first_seen_at": "2026-11-27T21:35:40.976164+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -2701,7 +2901,7 @@
       "published_at": "2026-11-27T15:11:00+00:00",
       "fingerprint": "166d614afbc7c578c7c7739e66fdb837ca7fed41bbcd0c8efa3f8571966d4499",
       "first_seen_at": "2026-11-27T21:35:40.976164+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -2729,7 +2929,7 @@
       "published_at": "2026-11-27T15:02:00+00:00",
       "fingerprint": "2729ff95c610ca9f1884dc18d83e9c23bf8f7cafb4eed122568a788ff663509e",
       "first_seen_at": "2026-11-27T21:35:40.976164+00:00",
-      "last_seen_at": "2026-11-27T21:35:40.976164+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -2771,7 +2971,7 @@
       "published_at": "2026-11-27T14:52:40+00:00",
       "fingerprint": "55b2041cd0d1638fb91812da09bb7d06cdf7510dc18a2134f4969468d3f2a6b5",
       "first_seen_at": "2026-11-28T03:29:01.523263+00:00",
-      "last_seen_at": "2026-11-28T03:29:01.523263+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -2827,7 +3027,7 @@
       "published_at": "2026-11-27T14:46:00+00:00",
       "fingerprint": "c070596cc9483702012c534fcc43f9a1d89b8713f437239dca1f83cb39337960",
       "first_seen_at": "2026-11-27T21:35:40.976164+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -3031,7 +3231,7 @@
       "published_at": "2026-11-27T13:50:02+00:00",
       "fingerprint": "31c471abfe4d6d5170eec0745805b254403546fa951cf26e0779935ef86976de",
       "first_seen_at": "2026-11-27T21:35:40.976164+00:00",
-      "last_seen_at": "2026-11-28T03:29:01.523263+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -3060,7 +3260,7 @@
       "published_at": "2026-11-27T13:50:00+00:00",
       "fingerprint": "7dc1447446e861fc0472c5383010169657781909232cf927578f3441e8cd8633",
       "first_seen_at": "2026-11-27T21:35:40.976164+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -3102,7 +3302,7 @@
       "published_at": "2026-11-27T13:39:44+00:00",
       "fingerprint": "b886e9164faa8bec598cd9fa5d3ed91238ed3adb861142f9a3476e8bc2190516",
       "first_seen_at": "2026-11-27T21:35:40.976164+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -3130,7 +3330,7 @@
       "published_at": "2026-11-27T13:29:34+00:00",
       "fingerprint": "8f25505f9364c45d844c6e78dc4688aa1091c5d22a5ab8c31807d0d1ba14c7c5",
       "first_seen_at": "2026-11-27T21:35:40.976164+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -3158,7 +3358,7 @@
       "published_at": "2026-11-27T13:20:27+00:00",
       "fingerprint": "ae10291f99fae47643f81c48f5137e2f08411138eeee351ec94fd7281a28fdff",
       "first_seen_at": "2026-11-27T21:35:40.976164+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -3186,7 +3386,7 @@
       "published_at": "2026-11-27T13:17:31+00:00",
       "fingerprint": "47307067c33c93d27d231e3c6f99c33ab31ca9805bbedcea16ed26436d9b07a2",
       "first_seen_at": "2026-11-27T21:35:40.976164+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -3228,7 +3428,7 @@
       "published_at": "2026-11-27T13:15:00+00:00",
       "fingerprint": "eb8bc29e8b1541c2731b07b6700e4de339e4a69168791e4665ca9bac78d170df",
       "first_seen_at": "2026-11-27T12:36:13.633402+00:00",
-      "last_seen_at": "2026-11-28T12:14:12.704189+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": [
         {
           "title": "蔣萬安選前之夜凱道登場！還沒開始「安」字大旗飄揚 現場人潮曝光",
@@ -3248,7 +3448,21 @@
       "published_at": "2026-11-27T13:15:00+00:00",
       "fingerprint": "5d2da38fa793175154cb4499468be18ce864882cea1cb60f966f4be6dc7b2ab7",
       "first_seen_at": "2026-11-27T21:35:40.976164+00:00",
-      "last_seen_at": "2026-11-27T21:35:40.976164+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "history": []
+    },
+    {
+      "id": "8340a3ab586ac359f1fae146",
+      "title": "選前之夜「超級彩蛋」揭曉！蔣萬安攜妻今晚10點半直播開箱愛的小窩",
+      "source": "自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12X1ZNQ3JnQTZQMnczeGF6TlJYM2lIV0cwRnEtSWFZZEd0a3g4a2FHRGQzdWFZdUpOZm44Tk91NTdTRVozdWNYcEtuZnRPMDVRcjVlZHRJTE9xMkdpVjNWNjRvSGNmWFYyQXfSAW9BVV95cUxNY0lNT2NMQkNteDdOcFk5SHNqZGo1VFJ4UjJVbC12RmIxSEtydnhURWpBdWVMR2lHcExudjVJLUhqck1QR0hzck9CM2VHcGdmcWl1eW9QYVM1YkRBb0lQSktWM0pib0VUX3ktSVE1aUU?oc=5",
+      "people": [
+        "jiang"
+      ],
+      "published_at": "2026-11-27T13:14:41+00:00",
+      "fingerprint": "657b4a2c63156e680265ec7cde45db9b718f08210444724b5946cbbcc25391b7",
+      "first_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -3290,7 +3504,7 @@
       "published_at": "2026-11-27T13:06:03+00:00",
       "fingerprint": "89e587ef469be05fb7702c2abffc679a29d45dc86a5101fac7a2b0a3f27e5a9d",
       "first_seen_at": "2026-11-27T21:35:40.976164+00:00",
-      "last_seen_at": "2026-11-27T21:35:40.976164+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -3332,7 +3546,7 @@
       "published_at": "2026-11-27T12:53:52+00:00",
       "fingerprint": "289fef2063bd14c071bd6ca0314dbca4b43f43453fff26b27589e1877c568a0b",
       "first_seen_at": "2026-11-27T21:35:40.976164+00:00",
-      "last_seen_at": "2026-11-28T03:29:01.523263+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -3544,7 +3758,7 @@
       "published_at": "2026-11-27T11:44:59+00:00",
       "fingerprint": "f4fd799e0f6ade48bef6a36f6dd959c23e6ffc82c739f1c39ab599209136e563",
       "first_seen_at": "2026-11-27T21:35:40.976164+00:00",
-      "last_seen_at": "2026-11-28T03:29:01.523263+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -3572,7 +3786,7 @@
       "published_at": "2026-11-27T11:43:00+00:00",
       "fingerprint": "a49c3434048da9af8a2f266e3b502475d98bf272b7209b70525d4b455b1cbef4",
       "first_seen_at": "2026-11-27T21:35:40.976164+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -3895,7 +4109,7 @@
       "published_at": "2026-11-27T11:15:00+00:00",
       "fingerprint": "4d1992e84731392059cca46a4bc3c14a00e1dac3299ef7be8fbfe62cb30bb955",
       "first_seen_at": "2026-11-27T12:36:13.633402+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -3979,7 +4193,7 @@
       "published_at": "2026-11-27T10:58:37+00:00",
       "fingerprint": "ca5499e6b1a622295986e2751cb8d82f440d578ac22acebb21bf7a8c3369a0b2",
       "first_seen_at": "2026-11-27T21:35:40.976164+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -4051,7 +4265,7 @@
       "published_at": "2026-11-27T10:46:22+00:00",
       "fingerprint": "bf34a09591baf6516c21c14988708d4103f72eb28877f3059bb9a4b9f5532470",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -4267,7 +4481,7 @@
       "published_at": "2026-11-27T10:00:00+00:00",
       "fingerprint": "6ad8270dd80177aba39624dea69a285c5053272a684bdce1b47c5b928ad2a1da",
       "first_seen_at": "2026-11-27T21:35:40.976164+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -4309,7 +4523,7 @@
       "published_at": "2026-11-27T09:47:24+00:00",
       "fingerprint": "d36ebdf20e7b13cc6835969defcb7734cdd37f734fc51600557ce8848b25b57c",
       "first_seen_at": "2026-11-27T12:36:13.633402+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -4407,7 +4621,7 @@
       "published_at": "2026-11-27T09:22:22+00:00",
       "fingerprint": "c23f3486e59f11e7e73a2d6f1bb934a9645aab3cdc99b05eab2fb5c13e2dac88",
       "first_seen_at": "2026-11-27T21:35:40.976164+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -4435,7 +4649,7 @@
       "published_at": "2026-11-27T09:16:12+00:00",
       "fingerprint": "2fe190814c59943b783a30985ef7e303e32db418973a28ec3290d208c0e26aeb",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -4510,6 +4724,20 @@
       "history": []
     },
     {
+      "id": "f3179bf77d5d1cad72bd9de1",
+      "title": "蔣萬安凱道之夜神秘嘉賓曝光！羅大佑傳將登台 壓軸合唱〈明天會更好〉",
+      "source": "三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1OM0NKTTMxN2NBSGdHWXNFYlBxSHlMRkVqeGF3RWVRb2hBZzJ4b3JPQU1YVjVfc25LcXhyenExak9TVFlMRTBURNIBTEFVX3lxTE50bXpCX2hybU40M2RaY01NYk5vQk9YNml6RnNaQm1qSkExb1BQX3BnYkNCNlZvWkg4ZEpHWldxSnczNUk5V0hDaEVxU3g?oc=5",
+      "people": [
+        "jiang"
+      ],
+      "published_at": "2026-11-27T08:29:00+00:00",
+      "fingerprint": "b5ef505ad8c94ed77afb3ee0a85073236b849f269a1b93d2c29dffcdea283646",
+      "first_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "history": []
+    },
+    {
       "id": "fc6d2d7e76ddf838cc7576ee",
       "title": "蔣萬安背後的「中國人」",
       "source": "銳傳媒",
@@ -4525,7 +4753,7 @@
     },
     {
       "id": "8a16387ffd3ca9c4d08adc9f",
-      "title": "2026台北市長政見比較》沈伯洋、蔣萬安交通、住宅、育兒政策一次看－商周頭條｜商周",
+      "title": "2026台北市長政見比較》沈伯洋、蔣萬安交通、住宅、育兒政策一次看",
       "source": "商周",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IY2V6VGRHdW5ReFZmcGx1Q3dHd0hVdGsxLXR5TVNEWkQ1c01wdW1sOVppcm1PTjdaM3ZxaUlxLVVyRnZVN002ZFBJZVlpRzI3Yk9ET3Z3elhlR2I4R3pTNnlB?oc=5",
       "people": [
@@ -4533,15 +4761,10 @@
         "shen"
       ],
       "published_at": "2026-11-27T08:00:00+00:00",
-      "fingerprint": "ffd07d3d8ac0806a286eb927ece643f645c54d6befdbfa9a9582158a6c0baa87",
+      "fingerprint": "6bf59e2482fa0503e8499cc1689f5658472712a53a874af3419cf17882bb822a",
       "first_seen_at": "2026-11-17T09:00:16.572703+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": [
-        {
-          "title": "2026台北市長政見比較》沈伯洋、蔣萬安交通、住宅、育兒政策一次看",
-          "fingerprint": "9564afc1c4fb82b9bc64164980b5d051227b70bf0079c4415b5e45805f364c3f",
-          "replaced_at": "2026-11-22T16:10:09.920345+00:00"
-        },
         {
           "title": "2026台北市長政見比較》沈伯洋、蔣萬安交通、住宅、育兒政策一次看 - 商周",
           "fingerprint": "a7082b2a34d4aafac7b78e2148af42b0d3a487d6721f17c83785be14378eb989",
@@ -4561,6 +4784,11 @@
           "title": "2026台北市長政見比較》沈伯洋、蔣萬安交通、住宅、育兒政策一次看",
           "fingerprint": "6c427ee6e04aea11c39bc5ca752114f5019fe166f339511ca498f2ec8fc8acba",
           "replaced_at": "2026-11-28T20:13:13.239702+00:00"
+        },
+        {
+          "title": "2026台北市長政見比較》沈伯洋、蔣萬安交通、住宅、育兒政策一次看－商周頭條｜商周",
+          "fingerprint": "ffd07d3d8ac0806a286eb927ece643f645c54d6befdbfa9a9582158a6c0baa87",
+          "replaced_at": "2026-11-29T01:21:39.936092+00:00"
         }
       ]
     },
@@ -4778,7 +5006,7 @@
       "published_at": "2026-11-27T05:46:13+00:00",
       "fingerprint": "9975fba86cc5036ff6a5575c798f98e3414ae0d2c4cbd70f1c2af40a737e8000",
       "first_seen_at": "2026-11-27T21:35:40.976164+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -4793,6 +5021,21 @@
       "fingerprint": "c3e0602cc1727fb5882b5fcdd9990dd99ac564e719ae5c54f19e7b441aaa0350",
       "first_seen_at": "2026-11-27T12:36:13.633402+00:00",
       "last_seen_at": "2026-11-27T12:36:13.633402+00:00",
+      "history": []
+    },
+    {
+      "id": "95ba0b54d4d7d1630e8b9603",
+      "title": "蔣萬安在凱道舉辦選前之夜 沈伯洋白天車掃、晚間直播",
+      "source": "公視新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tNFliYnRnWjF3bEp4UllNRW5jLXJ5S045UkpsZDNTRTVnSE5aWERuZTd4QWR1MWJFelhtRkFUOHVrTEloM01mQk5vUjl3RUk?oc=5",
+      "people": [
+        "jiang",
+        "shen"
+      ],
+      "published_at": "2026-11-27T05:01:00+00:00",
+      "fingerprint": "52ec3c7283950fef4bfd1828b47518f25d5f002931bf307e6eef67895049a447",
+      "first_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -4879,7 +5122,7 @@
       "published_at": "2026-11-27T04:11:58+00:00",
       "fingerprint": "ff9f39ed79d9e4a2fb7f81db7f12a00d41108e5f8d3efad9c4ac8310c7264ea4",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -4893,7 +5136,7 @@
       "published_at": "2026-11-27T04:10:00+00:00",
       "fingerprint": "81c1cd288f152791dbb992aa4cf28844b05584387dd2a9ba4c9d8ca703ac6141",
       "first_seen_at": "2026-11-27T12:36:13.633402+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -4921,7 +5164,7 @@
       "published_at": "2026-11-27T03:54:00+00:00",
       "fingerprint": "9cbef3567b759f32380e70adeec71a20e7693ff8f6e61e3112990e215c11c388",
       "first_seen_at": "2026-11-27T12:36:13.633402+00:00",
-      "last_seen_at": "2026-11-28T03:29:01.523263+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -4935,7 +5178,7 @@
       "published_at": "2026-11-27T03:36:58+00:00",
       "fingerprint": "fb1350bba33fd93702b634f11281ad9f947afeb5a6654b40692ddd24ee2a96da",
       "first_seen_at": "2026-11-27T12:36:13.633402+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -5087,7 +5330,7 @@
       "published_at": "2026-11-27T02:43:00+00:00",
       "fingerprint": "bc3c79de88cf164c21b7d84117698e5cd01d5f030f459ea4f1da6088d05a7a9f",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -5341,7 +5584,7 @@
       "published_at": "2026-11-27T02:00:16+00:00",
       "fingerprint": "a2a03131ec81a557df6f32bb7d2cbf969a20d1dba41e9c4e3cd71468b2112036",
       "first_seen_at": "2026-11-26T11:31:58.368131+00:00",
-      "last_seen_at": "2026-11-28T12:14:12.704189+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": [
         {
           "title": "九合一大選》沈伯洋、張善政不辦選前之夜！六都市長候選人選前之夜在哪？地點、活動資訊一次看",
@@ -5393,26 +5636,6 @@
       "history": []
     },
     {
-      "id": "e17a4c35dfd0cc63f4a194ae",
-      "title": "蔣萬安「勝選之夜」27日凱道登場韓國瑜侯友宜郝龍斌助講| 政治",
-      "source": "中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sSHJmRTNuN0I4TC1Qd3lhUmY4RGZFb1FlRmpOa1RtczN0c2JkS2tRSGo3MzhYeHpMOU9yeHp6MUZ2Si14SXIzOGpxZ1UzSTZVNVpaendZUURKNFY5cUxN?oc=5",
-      "people": [
-        "jiang"
-      ],
-      "published_at": "2026-11-27T01:51:00+00:00",
-      "fingerprint": "9b262ce2aa9c9fbfa7ff252a3704bdc538b2c3421efd6c98b611e50db7f9d57e",
-      "first_seen_at": "2026-11-26T20:28:17.146837+00:00",
-      "last_seen_at": "2026-11-27T03:09:40.999528+00:00",
-      "history": [
-        {
-          "title": "蔣萬安「勝選之夜」27日凱道登場韓國瑜侯友宜郝龍斌助講| 政治",
-          "fingerprint": "4449e31a235437083084a7019a6e9692f2deb5c0537c65c8d235cbb978fb9830",
-          "replaced_at": "2026-11-27T03:09:40.999528+00:00"
-        }
-      ]
-    },
-    {
       "id": "64581b47a0e31f6463ed5507",
       "title": "「選前之夜」直播近300家店串聯 沈伯洋曝很多驚喜：不到最後猜不到",
       "source": "台視新聞網",
@@ -5423,7 +5646,7 @@
       "published_at": "2026-11-27T01:40:13+00:00",
       "fingerprint": "cfe10385ba0339b57c2824200c5ba0b0cd61a17047183f52418183a7b8928850",
       "first_seen_at": "2026-11-27T12:36:13.633402+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -5565,7 +5788,7 @@
       "published_at": "2026-11-27T01:05:03+00:00",
       "fingerprint": "b2be39c79a178e72036884ca919803bfe4a8ac16e00ed492b7440c327fd1cc28",
       "first_seen_at": "2026-11-27T03:09:40.999528+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -5608,7 +5831,7 @@
       "published_at": "2026-11-27T00:28:00+00:00",
       "fingerprint": "e57568ac420ff86d01a71beafb6516e77dcd437e6f44c02ea9afde1e3d498eba",
       "first_seen_at": "2026-11-27T12:36:13.633402+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -5765,7 +5988,7 @@
       "published_at": "2026-11-26T22:28:58+00:00",
       "fingerprint": "fa46062e225b1824225deeab8f3c9721d62fb317765cbb872070e57548521b6b",
       "first_seen_at": "2026-11-27T12:36:13.633402+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -5822,7 +6045,7 @@
       "published_at": "2026-11-26T21:50:00+00:00",
       "fingerprint": "348a44f03dc41d3ac0c3362c54cdad2faf1dca7283c8c265b0868f8795c4c96a",
       "first_seen_at": "2026-11-28T03:29:01.523263+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -6110,7 +6333,7 @@
       "published_at": "2026-11-26T15:33:46+00:00",
       "fingerprint": "08f19be35194a8551a64757efc093de2b5fb1e8680af29383df1f9ce7bdb4a81",
       "first_seen_at": "2026-11-26T20:28:17.146837+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -6138,7 +6361,7 @@
       "published_at": "2026-11-26T14:33:23+00:00",
       "fingerprint": "9d553be6a90aab48c602b25ce369f3812825c4eb50f33e343c893e386f775cd9",
       "first_seen_at": "2026-11-26T20:28:17.146837+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": [
         {
           "title": "沈伯洋選前之夜白天行程出爐！全市大車掃6肥皂箱站點不下車開講| 2026九合一選舉",
@@ -6306,7 +6529,7 @@
       "published_at": "2026-11-26T13:31:46+00:00",
       "fingerprint": "af429982aa653f0f1ec1e3c461449588ce7fd2e75521881fea41768a87fbbf45",
       "first_seen_at": "2026-11-26T20:28:17.146837+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -6376,7 +6599,7 @@
       "published_at": "2026-11-26T12:59:00+00:00",
       "fingerprint": "603c77a58b575f33b7b2da5c1e379fd4ff4ff03375cd677d7737c8bbc5b613b9",
       "first_seen_at": "2026-11-26T20:28:17.146837+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": [
         {
           "title": "沈伯洋合體蔡英文公布27日白天赴多地與市民聊天、晚間線上直播| 政治",
@@ -6433,6 +6656,31 @@
       "history": []
     },
     {
+      "id": "e17a4c35dfd0cc63f4a194ae",
+      "title": "蔣萬安「勝選之夜」27日凱道登場韓國瑜侯友宜郝龍斌助講| 政治",
+      "source": "中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sSHJmRTNuN0I4TC1Qd3lhUmY4RGZFb1FlRmpOa1RtczN0c2JkS2tRSGo3MzhYeHpMOU9yeHp6MUZ2Si14SXIzOGpxZ1UzSTZVNVpaendZUURKNFY5cUxN?oc=5",
+      "people": [
+        "jiang"
+      ],
+      "published_at": "2026-11-26T12:36:00+00:00",
+      "fingerprint": "4449e31a235437083084a7019a6e9692f2deb5c0537c65c8d235cbb978fb9830",
+      "first_seen_at": "2026-11-26T20:28:17.146837+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "history": [
+        {
+          "title": "蔣萬安「勝選之夜」27日凱道登場韓國瑜侯友宜郝龍斌助講| 政治",
+          "fingerprint": "4449e31a235437083084a7019a6e9692f2deb5c0537c65c8d235cbb978fb9830",
+          "replaced_at": "2026-11-27T03:09:40.999528+00:00"
+        },
+        {
+          "title": "蔣萬安「勝選之夜」27日凱道登場韓國瑜侯友宜郝龍斌助講| 政治",
+          "fingerprint": "9b262ce2aa9c9fbfa7ff252a3704bdc538b2c3421efd6c98b611e50db7f9d57e",
+          "replaced_at": "2026-11-29T01:21:39.936092+00:00"
+        }
+      ]
+    },
+    {
       "id": "940e5ad4d34c47bc4746ea14",
       "title": "沈伯洋釋出最新影片吳念真旁白、小麻糬獻聲| 政治",
       "source": "中央社 CNA",
@@ -6485,7 +6733,7 @@
       "published_at": "2026-11-26T12:13:00+00:00",
       "fingerprint": "01bb4be1a2b6b93fdf08851e6b2421bd4a0132d6f60eecc39cf6d4f3dc38cf47",
       "first_seen_at": "2026-11-26T20:28:17.146837+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": [
         {
           "title": "提告傅崐萁索羅斯案敗訴沈伯洋：法官認太扯沒人信| 政治",
@@ -6505,7 +6753,7 @@
       "published_at": "2026-11-26T12:09:52+00:00",
       "fingerprint": "2405aff6c5984c3be49a9b956b9cee6c21241c546e46eaad800de40530d3a7df",
       "first_seen_at": "2026-11-26T20:28:17.146837+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -6533,7 +6781,7 @@
       "published_at": "2026-11-26T11:37:39+00:00",
       "fingerprint": "8b8c1d25aa7aef9d7d66ce4df4af0d596b6a025352fe76f3aade82f7e75bdef6",
       "first_seen_at": "2026-11-26T20:28:17.146837+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -6600,7 +6848,7 @@
       "published_at": "2026-11-26T11:11:00+00:00",
       "fingerprint": "8249e6dd429a902434c9cab281a2f4314bd5066da4de269cff186ca9ff99fa23",
       "first_seen_at": "2026-11-26T11:31:58.368131+00:00",
-      "last_seen_at": "2026-11-28T03:29:01.523263+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -6770,7 +7018,7 @@
       "published_at": "2026-11-26T10:05:29+00:00",
       "fingerprint": "d9c3968bd9610d8b3b2d48968134ebaf43341e7c1539f721a89c17e918d8baab",
       "first_seen_at": "2026-11-26T20:28:17.146837+00:00",
-      "last_seen_at": "2026-11-27T03:09:40.999528+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -7179,7 +7427,7 @@
       "published_at": "2026-11-26T08:06:00+00:00",
       "fingerprint": "b8d22c57ed255d6387b267e9df15851e30066cec4a2d4b74ed647856acc352a2",
       "first_seen_at": "2026-11-26T11:31:58.368131+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -7602,7 +7850,7 @@
       "published_at": "2026-11-26T06:30:22+00:00",
       "fingerprint": "3543f9ccfe09be7b4dcff477fb1caa6f2ef6b02ce29625cee6eab8037996517f",
       "first_seen_at": "2026-11-28T12:14:12.704189+00:00",
-      "last_seen_at": "2026-11-28T12:14:12.704189+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -7821,7 +8069,7 @@
       "published_at": "2026-11-26T04:55:00+00:00",
       "fingerprint": "b8218687f3bb0a5bbfc9c9c523d30abf7d2c2a7d01abf2933c9e89a9a1944c15",
       "first_seen_at": "2026-11-26T11:31:58.368131+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": [
         {
           "title": "沈伯洋取消仁愛路選前造勢 蔣萬安：願釋出市府路權",
@@ -7913,7 +8161,7 @@
       "published_at": "2026-11-26T04:25:40+00:00",
       "fingerprint": "d65dbda117174271413284ac248828d9b67427637526d89022775cd00cc69c1f",
       "first_seen_at": "2026-11-26T11:31:58.368131+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": [
         {
           "title": "【重磅快評】沈伯洋投票前緊咬傅崐萁 是選前最大失策？",
@@ -7988,7 +8236,7 @@
       "published_at": "2026-11-26T04:14:15+00:00",
       "fingerprint": "861b394e48a0033350e8baec23d5b18a5fe7bc3ef7eabe1c410017176e570b37",
       "first_seen_at": "2026-11-27T21:35:40.976164+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -8130,7 +8378,7 @@
       "published_at": "2026-11-26T03:32:00+00:00",
       "fingerprint": "0521397373e5af27f3cb6097bf2d167cbb9ba602301e3ca9605242ca13be4ee5",
       "first_seen_at": "2026-11-26T11:31:58.368131+00:00",
-      "last_seen_at": "2026-11-28T12:14:12.704189+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -8144,7 +8392,7 @@
       "published_at": "2026-11-26T03:25:00+00:00",
       "fingerprint": "8d7d2f05c1abb8e82b439061d1846b254fc30420d13e5930da834440595afb69",
       "first_seen_at": "2026-11-26T11:31:58.368131+00:00",
-      "last_seen_at": "2026-11-28T12:14:12.704189+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -8329,7 +8577,7 @@
       "published_at": "2026-11-26T02:55:00+00:00",
       "fingerprint": "a8c024c34d50ea0a33b5c9c55a02092178bce6b37589760cb97c4f38bb4c3f7b",
       "first_seen_at": "2026-11-27T12:36:13.633402+00:00",
-      "last_seen_at": "2026-11-28T03:29:01.523263+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -8509,7 +8757,7 @@
       "published_at": "2026-11-26T02:25:51+00:00",
       "fingerprint": "72f9ac36d21272a71c2ef719f575108c59f05967c3ca69f3fe61326d379aabe8",
       "first_seen_at": "2026-11-28T20:13:13.239702+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -8705,7 +8953,7 @@
       "published_at": "2026-11-26T01:55:37+00:00",
       "fingerprint": "b4163383908d30478fba46749bba436dc46077c68ea99a52c5043f87e47fa061",
       "first_seen_at": "2026-11-26T11:31:58.368131+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -8720,7 +8968,7 @@
       "published_at": "2026-11-26T01:55:00+00:00",
       "fingerprint": "b6961461cecb87956e9dad9c8bfd97d7d0b6e9983152b56debfb5490701bc347",
       "first_seen_at": "2026-11-26T11:31:58.368131+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -8782,7 +9030,7 @@
       "published_at": "2026-11-26T01:44:00+00:00",
       "fingerprint": "11e3a239c287252862f3a9b4258322d90681143c3916e2ad6d3a548aaa719753",
       "first_seen_at": "2026-11-26T02:44:20.920786+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -8919,6 +9167,20 @@
       "history": []
     },
     {
+      "id": "ba406ecf3a0b37fa24e1ffd9",
+      "title": "願取消開票活動、讓市府路權給沈陣營 蔣萬安：應說明為何封路4天",
+      "source": "台視新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFbXotS1U0dWFUNF9LNkN4dFZZQXpkay1iUW9fTVlhNm1jTHYtYjVtbS1wRVNwLXFpSmZqYVd2UEJwUXU3ZHZXRkgxVEN4MGxOSHc3TElvMA?oc=5",
+      "people": [
+        "jiang"
+      ],
+      "published_at": "2026-11-26T01:16:52+00:00",
+      "fingerprint": "8d759ae7eb819125094df06267311b6e8b478c44260b12ca3312504afb9e0d8d",
+      "first_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "history": []
+    },
+    {
       "id": "04f0a29f01e2b18c6ee7955d",
       "title": "沈伯洋稱北平東路只搶一天無時間準備 翟本喬提2024年民眾黨就曾做到",
       "source": "UDN",
@@ -8944,7 +9206,7 @@
       "published_at": "2026-11-26T01:05:02+00:00",
       "fingerprint": "918a97f77aea4f73a9e0e8ba936c4a900ae556bdba8d1fbc43ddbec768670212",
       "first_seen_at": "2026-11-26T02:44:20.920786+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": [
         {
           "title": "快訊／蔣萬安讓27日市府路路權 沈伯洋揭原因：哪種配套都不可行",
@@ -9095,7 +9357,7 @@
       "published_at": "2026-11-26T00:24:00+00:00",
       "fingerprint": "2733e67b204123ea98e684d903aec2ea892468c90ce27351038f91dea08730de",
       "first_seen_at": "2026-11-26T02:44:20.920786+00:00",
-      "last_seen_at": "2026-11-26T02:44:20.920786+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -9153,7 +9415,7 @@
       "published_at": "2026-11-26T00:10:48+00:00",
       "fingerprint": "ccf615d7ce2e737cdf6a500fd2bcbcb639cd42d790b3d72ba6e3b6e824395dcc",
       "first_seen_at": "2026-11-26T02:44:20.920786+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": [
         {
           "title": "沈伯洋取消選前之夜實體造勢 蔣萬安競辦：願讓市府路權",
@@ -9455,7 +9717,7 @@
       "published_at": "2026-11-25T22:21:00+00:00",
       "fingerprint": "2e368fa72889a72b3090ba34a264965ca807d411abe7d4851932f6eb429c9d7e",
       "first_seen_at": "2026-11-27T12:36:13.633402+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -9485,7 +9747,7 @@
       "published_at": "2026-11-25T22:06:00+00:00",
       "fingerprint": "0cea8a7dcfb2538b9af47f948696202eb79e0bf583b33cf8f2393e77d358b545",
       "first_seen_at": "2026-11-25T19:59:09.656474+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": [
         {
           "title": "沈伯洋取消選前之夜！蔣萬安臉書被灌爆 網轟：濫用職權阻對手辦活動",
@@ -9519,7 +9781,7 @@
       "published_at": "2026-11-25T21:18:00+00:00",
       "fingerprint": "6fb169c1b3d9d16326c6b03e04e4d7af921e3990c0ba6c3125a6017ae1841c25",
       "first_seen_at": "2026-11-26T02:44:20.920786+00:00",
-      "last_seen_at": "2026-11-27T12:36:13.633402+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -9987,7 +10249,7 @@
       "published_at": "2026-11-25T15:42:42+00:00",
       "fingerprint": "a4085fa6fc98fb7d9eac163ee3fcc671f39a5c60d56751e9a08d66400a949b5e",
       "first_seen_at": "2026-11-25T19:59:09.656474+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": [
         {
           "title": "沈伯洋宣布取消市民之夜 賴清德：睿智且勇敢的決定",
@@ -10082,7 +10344,7 @@
       "published_at": "2026-11-25T15:19:00+00:00",
       "fingerprint": "904e0155c6976a47428a30a92765d9065b3152fce54d9cb42722bdcd36f88d71",
       "first_seen_at": "2026-11-26T02:44:20.920786+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -10096,7 +10358,7 @@
       "published_at": "2026-11-25T15:17:00+00:00",
       "fingerprint": "8cba50c632044280c4c36dc725d4756a912bd47b85ef6e46a0e7e2c310510707",
       "first_seen_at": "2026-11-25T19:59:09.656474+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -10124,7 +10386,7 @@
       "published_at": "2026-11-25T15:16:18+00:00",
       "fingerprint": "dd4d551d498fc9ab4268ae7d5eca1c273f65bcf618513310e210453f49f32495",
       "first_seen_at": "2026-11-25T19:59:09.656474+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -10208,7 +10470,7 @@
       "published_at": "2026-11-25T14:55:01+00:00",
       "fingerprint": "cded4cc085555943928b1b164b4cc0f7c0538f28bd925fd2309da74da6416f72",
       "first_seen_at": "2026-11-25T19:59:09.656474+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -10236,7 +10498,7 @@
       "published_at": "2026-11-25T14:51:22+00:00",
       "fingerprint": "c33c76caaf96e70d7b0d26bf96c857324773da31d0b3eb371e5727be6e702439",
       "first_seen_at": "2026-11-25T19:59:09.656474+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -10278,7 +10540,7 @@
       "published_at": "2026-11-25T14:46:00+00:00",
       "fingerprint": "99c1a40ecbb452356a49e15462fd8a61f57339d53cae96fd8cec428785297b04",
       "first_seen_at": "2026-11-25T19:59:09.656474+00:00",
-      "last_seen_at": "2026-11-27T21:35:40.976164+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -10320,7 +10582,7 @@
       "published_at": "2026-11-25T13:44:00+00:00",
       "fingerprint": "4df36920f0ea27ede1252527b22d44cf0507063a2b84ce0a38208bb8672c5d5e",
       "first_seen_at": "2026-11-27T12:36:13.633402+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -10562,7 +10824,7 @@
       "published_at": "2026-11-25T12:17:59+00:00",
       "fingerprint": "7f3ef29c953ee51c8521e5c9d4a73b46d753c28d57a25fd6978bea442cd3a6f3",
       "first_seen_at": "2026-11-25T19:59:09.656474+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -10682,7 +10944,7 @@
       "published_at": "2026-11-25T10:49:20+00:00",
       "fingerprint": "d57a09cafc037ab31bfd7c82f1dac90a6b6763336eac1133caba479ecb411c3e",
       "first_seen_at": "2026-11-25T19:59:09.656474+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -11237,7 +11499,7 @@
       "published_at": "2026-11-25T08:24:00+00:00",
       "fingerprint": "cf9fd5180d0ace84d5f437858bba734453d095c36d26cde98eead491204d82ad",
       "first_seen_at": "2026-11-25T10:22:10.400557+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -12070,7 +12332,7 @@
       "published_at": "2026-11-25T03:08:47+00:00",
       "fingerprint": "1ef21febe247e8480f1558054a9ceb2683f636bcb569962d56a2ef99d5d3dafd",
       "first_seen_at": "2026-11-25T10:22:10.400557+00:00",
-      "last_seen_at": "2026-11-25T19:59:09.656474+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -12260,7 +12522,7 @@
       "published_at": "2026-11-25T02:05:08+00:00",
       "fingerprint": "43e24de480b59ccedcd57c2ea878449cef920078c37d99cc6412fdc47b098805",
       "first_seen_at": "2026-11-25T10:22:10.400557+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -12295,7 +12557,7 @@
       "published_at": "2026-11-25T01:50:46+00:00",
       "fingerprint": "1d8d739dea3f9d62c898dc7101b80891ae96e40fc10c2823a4b2cfa4d7d4ec76",
       "first_seen_at": "2026-11-25T10:22:10.400557+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -12324,7 +12586,7 @@
       "published_at": "2026-11-25T01:32:57+00:00",
       "fingerprint": "e49ac6a0d2261df7b4177d30d6f88a2963b6757a8376d57b31fca031870332b2",
       "first_seen_at": "2026-11-25T10:22:10.400557+00:00",
-      "last_seen_at": "2026-11-28T12:14:12.704189+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -12519,7 +12781,7 @@
       "published_at": "2026-11-24T21:37:00+00:00",
       "fingerprint": "f14d749bbb6fb07a6e3be7fe5bbfe8b78dda87ebbc82a26212a279fe16798dc6",
       "first_seen_at": "2026-11-25T19:59:09.656474+00:00",
-      "last_seen_at": "2026-11-27T03:09:40.999528+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -12694,7 +12956,7 @@
       "published_at": "2026-11-24T16:00:00+00:00",
       "fingerprint": "5c1a29f992dc6d75f968427d307d13705773c314e29219a33f12c669d37549dd",
       "first_seen_at": "2026-11-25T10:22:10.400557+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": [
         {
           "title": "沈伯洋認了拿索羅斯錢 「一毛沒進口袋」",
@@ -13205,7 +13467,7 @@
       "published_at": "2026-11-24T11:49:22+00:00",
       "fingerprint": "4e0d22eeab16284eeb5a46249d706bf3a9fe9051e590d448789d8a017ad7eaaf",
       "first_seen_at": "2026-11-24T17:31:53.739599+00:00",
-      "last_seen_at": "2026-11-27T03:09:40.999528+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -13529,7 +13791,7 @@
       "published_at": "2026-11-24T09:42:30+00:00",
       "fingerprint": "a0c030184f1c89c68f24b756bcf20b56e2574e6f5615225034656acc728f5b80",
       "first_seen_at": "2026-11-24T17:31:53.739599+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -13543,7 +13805,7 @@
       "published_at": "2026-11-24T09:38:56+00:00",
       "fingerprint": "278a790bd7fbdf8208e4c126e5d36eccd934c018a50a77176af03c5f73aed912",
       "first_seen_at": "2026-11-27T12:36:13.633402+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -14178,7 +14440,7 @@
       "published_at": "2026-11-24T06:16:54+00:00",
       "fingerprint": "40b3ba929d50374886314af2bc3b936d26b0551b396d1f5c40a13b6fd9741052",
       "first_seen_at": "2026-11-24T17:31:53.739599+00:00",
-      "last_seen_at": "2026-11-27T03:09:40.999528+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -14384,7 +14646,7 @@
       "published_at": "2026-11-24T05:12:50+00:00",
       "fingerprint": "e6b9b0df27289301c1f4e7320bf51491fdd798eabe38a97eb47ca7bccbb5c022",
       "first_seen_at": "2026-11-27T12:36:13.633402+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -14991,7 +15253,7 @@
       "published_at": "2026-11-24T03:20:00+00:00",
       "fingerprint": "926ec87c0deb5a70065251a6b1d30317607e4fd9e49f231e064151922ac1efea",
       "first_seen_at": "2026-11-24T06:07:05.793390+00:00",
-      "last_seen_at": "2026-11-27T03:09:40.999528+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -15063,7 +15325,7 @@
       "published_at": "2026-11-24T03:12:27+00:00",
       "fingerprint": "42175cd8433a7266b02d0d048278c1e781c036e01ba8322538c47ecd32857d94",
       "first_seen_at": "2026-11-24T06:07:05.793390+00:00",
-      "last_seen_at": "2026-11-25T01:32:20.112295+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -15297,7 +15559,7 @@
       "published_at": "2026-11-24T02:27:00+00:00",
       "fingerprint": "ae6aa7cc92977901da6d5db7b217fae3c7281062ef32d4b679b410ab02a45e5d",
       "first_seen_at": "2026-11-25T10:22:10.400557+00:00",
-      "last_seen_at": "2026-11-25T10:22:10.400557+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -15340,7 +15602,7 @@
       "published_at": "2026-11-24T02:23:00+00:00",
       "fingerprint": "aa12794f125efa0c1278232dea9b12f7c79f21c681066d4d7f7779f8f22fe45d",
       "first_seen_at": "2026-11-24T06:07:05.793390+00:00",
-      "last_seen_at": "2026-11-27T03:09:40.999528+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -15551,7 +15813,7 @@
       "published_at": "2026-11-24T01:45:47+00:00",
       "fingerprint": "7e59611238f45e172ffb05f92473ed5df7ed859792c841f259aefc9a3d36b0d7",
       "first_seen_at": "2026-11-24T06:07:05.793390+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -15579,7 +15841,7 @@
       "published_at": "2026-11-24T01:33:17+00:00",
       "fingerprint": "a34883597d890cb3c32389c331b5b8d8f7b3ee3809d69ea2c7f1681121bb850d",
       "first_seen_at": "2026-11-24T06:07:05.793390+00:00",
-      "last_seen_at": "2026-11-27T03:09:40.999528+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -16025,7 +16287,7 @@
       "published_at": "2026-11-23T13:55:25+00:00",
       "fingerprint": "c66d6efe4c15a94c62d43c7cf195ddc9194fab3f57e2e166e26c9675d52b9715",
       "first_seen_at": "2026-11-23T22:12:47.160221+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -16642,7 +16904,7 @@
       "published_at": "2026-11-23T08:46:00+00:00",
       "fingerprint": "89a9bdfde6df50e94373c8cc8ee7323b08402cdcbbb0dd348d1cbd3d70c8b1fd",
       "first_seen_at": "2026-11-23T10:37:58.005574+00:00",
-      "last_seen_at": "2026-11-27T12:36:13.633402+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -17427,7 +17689,7 @@
       "published_at": "2026-11-23T05:15:50+00:00",
       "fingerprint": "2ee470dcf25230dba4097cf910e096f0228adebc188220f79fbf8469a5bc5bb1",
       "first_seen_at": "2026-11-23T10:37:58.005574+00:00",
-      "last_seen_at": "2026-11-27T03:09:40.999528+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -17624,7 +17886,7 @@
       "published_at": "2026-11-23T04:40:00+00:00",
       "fingerprint": "eeccc8651cec77a8b909854eda80d1ec5240e5b9eba7e07679dc2277dc407205",
       "first_seen_at": "2026-11-23T10:37:58.005574+00:00",
-      "last_seen_at": "2026-11-27T03:09:40.999528+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -17737,7 +17999,7 @@
       "published_at": "2026-11-23T04:30:00+00:00",
       "fingerprint": "8ff5a17b864c73489c652405f7110c1aa671c983d6cd69cc5e9716b8924478b0",
       "first_seen_at": "2026-11-23T10:37:58.005574+00:00",
-      "last_seen_at": "2026-11-25T01:32:20.112295+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -17998,7 +18260,7 @@
       "published_at": "2026-11-23T03:24:00+00:00",
       "fingerprint": "d69b8e0450eb861e6e9ba64d0cb906f41f7b44cc82d9603e573b99d8249a9b55",
       "first_seen_at": "2026-11-23T10:37:58.005574+00:00",
-      "last_seen_at": "2026-11-27T03:09:40.999528+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -19327,7 +19589,7 @@
       "published_at": "2026-11-22T12:34:00+00:00",
       "fingerprint": "a25f44e6e0101144ea6651fefc67df3d2098c2061f835f96a33c80f23e884b41",
       "first_seen_at": "2026-11-22T16:10:09.920345+00:00",
-      "last_seen_at": "2026-11-27T03:09:40.999528+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -21325,6 +21587,32 @@
       "history": []
     },
     {
+      "id": "bfbef9a97f61650da030299e",
+      "title": "蔣萬安為賴士葆失言致歉 沈伯洋赴新竹為莊競程造勢",
+      "source": "公視新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XWThzb2pIYVVmY0pHdmFxTE5IaUZ4dDM2NktpTFVsbzFrRVhmRzBlaUpJdERKTjhyQUhFcWF0eXBvRVVuaS1VMEZnTTNpNk0?oc=5",
+      "people": [
+        "jiang",
+        "shen"
+      ],
+      "published_at": "2026-11-22T05:12:09+00:00",
+      "fingerprint": "800aa3e5084e9f453ac3b5eac5389f8d4625bec8044fb764958db433cb7220cb",
+      "first_seen_at": "2026-11-22T07:57:06.485989+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
+      "history": [
+        {
+          "title": "蔣萬安為賴士葆失言致歉 沈伯洋赴新竹為莊競程造勢",
+          "fingerprint": "800aa3e5084e9f453ac3b5eac5389f8d4625bec8044fb764958db433cb7220cb",
+          "replaced_at": "2026-11-22T16:10:09.920345+00:00"
+        },
+        {
+          "title": "蔣萬安為賴士葆失言致歉 沈伯洋赴新竹為莊競程造勢",
+          "fingerprint": "98ffe2369df08d60007819bd5221e4e1adb6d4b3d86111a7b46eaac3963f19a6",
+          "replaced_at": "2026-11-29T01:21:39.936092+00:00"
+        }
+      ]
+    },
+    {
       "id": "f3485f1ede22c66ccf972e69",
       "title": "秦慧珠4年前牽線不甩！蔣萬安今拜會宋楚瑜",
       "source": "Yahoo新聞",
@@ -21434,7 +21722,7 @@
       "published_at": "2026-11-22T04:48:00+00:00",
       "fingerprint": "6f522718a568b9b7d5b9202b0eeabf3427d1588b3a70d20a1c1c7a8f8df4ff5f",
       "first_seen_at": "2026-11-22T07:57:06.485989+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -21637,7 +21925,7 @@
       "published_at": "2026-11-22T03:30:07+00:00",
       "fingerprint": "0e1d9eacb8c36d85e89c0c489879ea62698aaff902e631e803fbafbc674fda58",
       "first_seen_at": "2026-11-22T07:57:06.485989+00:00",
-      "last_seen_at": "2026-11-22T07:57:06.485989+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -22014,7 +22302,7 @@
       "published_at": "2026-11-22T02:31:19+00:00",
       "fingerprint": "f17c1e8f2b12ca90be1d44ce6d0fb304c89155b46ecfb966685b5ed1ac3de55d",
       "first_seen_at": "2026-11-22T07:57:06.485989+00:00",
-      "last_seen_at": "2026-11-28T20:13:13.239702+00:00",
+      "last_seen_at": "2026-11-29T01:21:39.936092+00:00",
       "history": []
     },
     {
@@ -27062,27 +27350,6 @@
           "title": "蔣萬安、故宮全面開戰了！他竟喊「為何一直問」 雙方說法全曝光",
           "fingerprint": "1afd6900d28f45aff843d4346bf85a391a3722cf957c9a63f969e842a93c8a37",
           "replaced_at": "2026-11-20T18:46:29.546708+00:00"
-        }
-      ]
-    },
-    {
-      "id": "bfbef9a97f61650da030299e",
-      "title": "蔣萬安為賴士葆失言致歉 沈伯洋赴新竹為莊競程造勢",
-      "source": "公視新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XWThzb2pIYVVmY0pHdmFxTE5IaUZ4dDM2NktpTFVsbzFrRVhmRzBlaUpJdERKTjhyQUhFcWF0eXBvRVVuaS1VMEZnTTNpNk0?oc=5",
-      "people": [
-        "jiang",
-        "shen"
-      ],
-      "published_at": "2026-11-20T09:49:33+00:00",
-      "fingerprint": "98ffe2369df08d60007819bd5221e4e1adb6d4b3d86111a7b46eaac3963f19a6",
-      "first_seen_at": "2026-11-22T07:57:06.485989+00:00",
-      "last_seen_at": "2026-11-22T16:10:09.920345+00:00",
-      "history": [
-        {
-          "title": "蔣萬安為賴士葆失言致歉 沈伯洋赴新竹為莊競程造勢",
-          "fingerprint": "800aa3e5084e9f453ac3b5eac5389f8d4625bec8044fb764958db433cb7220cb",
-          "replaced_at": "2026-11-22T16:10:09.920345+00:00"
         }
       ]
     },
